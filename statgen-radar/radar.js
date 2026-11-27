@@ -313,10 +313,17 @@ async function renderArticle() {
   }
 
   try {
-    const response = await fetch(`reports/${date}.md?v=${Date.now()}`);
+    const reportPath = `reports/${date}.md`;
+    if (typeof window.markdownit !== 'function') {
+      root.innerHTML = `<h1>Brief preview unavailable</h1><p>Try reloading the page, or <a href="${reportPath}">open the source brief</a>.</p>`;
+      return;
+    }
+    const response = await fetch(`${reportPath}?v=${Date.now()}`);
     if (!response.ok) throw new Error(`Brief request failed: ${response.status}`);
     const markdown = await response.text();
-    root.innerHTML = window.marked ? marked.parse(markdown) : `<pre>${escapeHtml(markdown)}</pre>`;
+    // Reports contain third-party titles and abstracts. Do not render raw HTML.
+    const parser = window.markdownit({ html: false, linkify: true });
+    root.innerHTML = parser.render(markdown);
     const stats = parseBriefStats(markdown);
     tidyBriefMeta(root);
     injectSummaryGrid(root, stats);

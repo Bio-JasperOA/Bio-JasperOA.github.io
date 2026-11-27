@@ -48,7 +48,7 @@
   border-color: rgba(49, 105, 198, .34);
 }
 
-.radar-brief { overflow-wrap: normal; }
+.radar-brief { min-width: 0; overflow-wrap: anywhere; }
 .radar-brief > h1 {
   border-bottom: 1px solid rgba(49, 105, 198, .14);
   font-size: clamp(2.2rem, 5vw, 3.8rem);
@@ -62,7 +62,7 @@
   margin-top: 3.5rem;
   padding-top: 2rem;
 }
-.radar-brief h3 { font-size: 1.08rem; line-height: 1.45; margin-top: 2.2rem; }
+.radar-brief > h3 { font-size: 1.08rem; line-height: 1.45; margin-top: 2.2rem; }
 .radar-brief p,
 .radar-brief li { color: #4f5c70; font-size: 1rem; line-height: 1.78; }
 .radar-brief strong { color: #18243a; }
