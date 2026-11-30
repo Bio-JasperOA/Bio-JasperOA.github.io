@@ -1,5 +1,24 @@
 [
   {
+    "inclusion_date": "2026-11-30",
+    "article": "Template-based RNA structure prediction advanced through a blind code competition",
+    "journal": "bioRxiv",
+    "source": "bioRxiv",
+    "record_type": "Preprint",
+    "doi": "10.64898/2025.12.30.696949",
+    "score": 17.0,
+    "relevance_score": 13.0,
+    "ai_score": 6.0,
+    "life_science_score": 7.0,
+    "priority_score": 0.0,
+    "publication_score": 4.0,
+    "impact_factor": null,
+    "impact_factor_label": "Preprint",
+    "published": "2026-11-29",
+    "profile": "ai-for-life-science",
+    "brief_url": "/statgen-radar/article.html?date=2026-11-30"
+  },
+  {
     "inclusion_date": "2026-11-29",
     "article": "NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics",
     "journal": "bioRxiv",
