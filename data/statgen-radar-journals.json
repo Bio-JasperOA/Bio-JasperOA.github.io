@@ -1,5 +1,24 @@
 [
   {
+    "inclusion_date": "2026-12-05",
+    "article": "H2O: A Foundation Model Bridging Histopathology to Spatial Multi-Omics Profiling",
+    "journal": "bioRxiv",
+    "source": "bioRxiv",
+    "record_type": "Preprint",
+    "doi": "10.64898/2026.04.21.717342",
+    "score": 68.0,
+    "relevance_score": 64.0,
+    "ai_score": 29.0,
+    "life_science_score": 31.0,
+    "priority_score": 4.0,
+    "publication_score": 4.0,
+    "impact_factor": null,
+    "impact_factor_label": "Preprint",
+    "published": "2026-12-04",
+    "profile": "ai-for-life-science",
+    "brief_url": "/statgen-radar/article.html?date=2026-12-05"
+  },
+  {
     "inclusion_date": "2026-12-04",
     "article": "Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction",
     "journal": "bioRxiv",
