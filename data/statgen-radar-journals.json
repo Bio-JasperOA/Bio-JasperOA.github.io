@@ -1,5 +1,24 @@
 [
   {
+    "inclusion_date": "2026-12-14",
+    "article": "Devo: A spatiotemporal world model of cell state across development and disease",
+    "journal": "bioRxiv",
+    "source": "bioRxiv",
+    "record_type": "Preprint",
+    "doi": "10.64898/2026.12.13.773672",
+    "score": 33.0,
+    "relevance_score": 29.0,
+    "ai_score": 6.0,
+    "life_science_score": 19.0,
+    "priority_score": 4.0,
+    "publication_score": 4.0,
+    "impact_factor": null,
+    "impact_factor_label": "Preprint",
+    "published": "2026-12-13",
+    "profile": "ai-for-life-science",
+    "brief_url": "/statgen-radar/article.html?date=2026-12-14"
+  },
+  {
     "inclusion_date": "2026-12-12",
     "article": "LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML",
     "journal": "bioRxiv",
