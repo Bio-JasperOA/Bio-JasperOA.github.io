@@ -1,5 +1,24 @@
 [
   {
+    "inclusion_date": "2026-12-17",
+    "article": "Protein language models do not share a universal latent space geometry",
+    "journal": "bioRxiv",
+    "source": "bioRxiv",
+    "record_type": "Preprint",
+    "doi": "10.64898/2026.12.14.773857",
+    "score": 16.0,
+    "relevance_score": 12.0,
+    "ai_score": 6.0,
+    "life_science_score": 6.0,
+    "priority_score": 0.0,
+    "publication_score": 4.0,
+    "impact_factor": null,
+    "impact_factor_label": "Preprint",
+    "published": "2026-12-16",
+    "profile": "ai-for-life-science",
+    "brief_url": "/statgen-radar/article.html?date=2026-12-17"
+  },
+  {
     "inclusion_date": "2026-12-16",
     "article": "EffectorGeneP enables accurate gene annotation in eukaryotic pathogen genomes from infection transcriptomes",
     "journal": "Nature Communications",
