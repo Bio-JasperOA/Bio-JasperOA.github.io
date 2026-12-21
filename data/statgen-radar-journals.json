@@ -1,5 +1,24 @@
 [
   {
+    "inclusion_date": "2026-12-21",
+    "article": "MADDIE: A human-supervised language model workflow aids analysis and biological interpretation of untargeted metabolomics experiments",
+    "journal": "bioRxiv",
+    "source": "bioRxiv",
+    "record_type": "Preprint",
+    "doi": "10.64898/2026.12.12.773540",
+    "score": 17.0,
+    "relevance_score": 13.0,
+    "ai_score": 6.0,
+    "life_science_score": 7.0,
+    "priority_score": 0.0,
+    "publication_score": 4.0,
+    "impact_factor": null,
+    "impact_factor_label": "Preprint",
+    "published": "2026-12-20",
+    "profile": "ai-for-life-science",
+    "brief_url": "/statgen-radar/article.html?date=2026-12-21"
+  },
+  {
     "inclusion_date": "2026-12-19",
     "article": "MalusSage 1.0: a large language model for apple research",
     "journal": "bioRxiv",
