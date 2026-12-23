@@ -1,5 +1,24 @@
 [
   {
+    "inclusion_date": "2026-12-23",
+    "article": "Dissecting the cis-regulatory syntax of transcription initiation with deep learning",
+    "journal": "Nature Genetics",
+    "source": "Nature Genetics",
+    "record_type": "Journal article",
+    "doi": "10.1038/s41588-026-02863-w",
+    "score": 26.0,
+    "relevance_score": 16.0,
+    "ai_score": 10.0,
+    "life_science_score": 6.0,
+    "priority_score": 0.0,
+    "publication_score": 10.0,
+    "impact_factor": 25.5,
+    "impact_factor_label": "25.5",
+    "published": "2026-12-22",
+    "profile": "ai-for-life-science",
+    "brief_url": "/statgen-radar/article.html?date=2026-12-23"
+  },
+  {
     "inclusion_date": "2026-12-22",
     "article": "An agentic AI spatial molecular foundation model of the brain",
     "journal": "Nature Methods",
