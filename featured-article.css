@@ -1,5 +1,10 @@
 .featured-article-note {
-  color: var(--ink);
-  font-size: var(--fs-body);
+  border: 1px solid var(--blue);
+  color: var(--blue);
+  display: inline-block;
+  font-size: var(--fs-small);
   font-weight: 600;
+  line-height: 1.2;
+  margin-left: 6px;
+  padding: 2px 7px;
 }

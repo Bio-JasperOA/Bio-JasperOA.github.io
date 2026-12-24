@@ -21,8 +21,9 @@
   --serif: "Newsreader", Charter, Georgia, serif;
   --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
-  --fs-h1: 36px;
-  --fs-h2: 22px;
+  --fs-h1: 40px;
+  --fs-h2: 23px;
+  --fs-lead: 17px;
   --fs-body: 15px;
   --fs-small: 13px;
 
@@ -215,12 +216,22 @@ h2 {
   color: var(--blue-hover);
 }
 
-/* Narrative Prose (Unified --fs-body & --ink) */
+/* Narrative Prose — Clear Lead Thesis vs Supporting Body */
+.lead-thesis {
+  border-left: 2.5px solid var(--blue);
+  color: var(--ink);
+  font-size: var(--fs-lead);
+  font-weight: 500;
+  line-height: 1.68;
+  margin: 0 0 20px;
+  padding-left: 16px;
+}
+
 .narrative-prose p {
   color: var(--ink);
   font-size: var(--fs-body);
-  line-height: 1.82;
-  margin: 0 0 16px;
+  line-height: 1.78;
+  margin: 0 0 12px;
 }
 
 .narrative-prose p:last-child {
@@ -257,9 +268,9 @@ h2 {
   border-bottom: 1px solid var(--line-soft);
   display: grid;
   font-size: var(--fs-body);
-  gap: 20px;
-  grid-template-columns: 72px minmax(0, 1fr);
-  padding: 20px 0;
+  gap: 24px;
+  grid-template-columns: 136px minmax(0, 1fr);
+  padding: 22px 0;
 }
 
 .paper-entry:last-child {
@@ -269,10 +280,20 @@ h2 {
 
 .paper-year {
   color: var(--ink);
-  font-size: var(--fs-body);
+  display: flex;
+  flex-direction: column;
+  font-size: var(--fs-small);
   font-variant-numeric: tabular-nums;
-  font-weight: 500;
-  line-height: 1.65;
+  font-weight: 600;
+  gap: 4px;
+  line-height: 1.55;
+  padding-top: 3px;
+}
+
+.paper-role-note {
+  color: var(--ink);
+  font-size: var(--fs-small);
+  font-weight: 400;
 }
 
 .paper-body {
@@ -282,9 +303,19 @@ h2 {
 .paper-title {
   color: var(--blue);
   display: inline;
-  font-size: var(--fs-body);
-  font-weight: 600;
-  line-height: 1.6;
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.48;
+}
+
+.entry-heading {
+  color: var(--ink);
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.45;
+  margin: 0 0 6px;
 }
 
 .paper-title .arrow {
@@ -314,7 +345,16 @@ h2 {
 .paper-authors strong,
 .paper-venue strong {
   color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--blue);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+.paper-venue .venue-num {
   font-weight: 600;
+  text-decoration: none;
 }
 
 .paper-venue em,
@@ -387,7 +427,7 @@ h2 {
 .footnote-line {
   color: var(--ink);
   font-size: var(--fs-small);
-  margin: 10px 0 0 92px;
+  margin: 10px 0 0 160px;
 }
 
 /* ==========================================================================
@@ -542,8 +582,9 @@ footer a {
    ========================================================================== */
 @media (max-width: 680px) {
   :root {
-    --fs-h1: 30px;
+    --fs-h1: 32px;
     --fs-h2: 20px;
+    --fs-lead: 16px;
   }
 
   .site-header {
