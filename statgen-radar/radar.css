@@ -1,18 +1,19 @@
 .radar-shell {
-  max-width: 980px;
+  max-width: 1080px;
 }
 
 body:has(.radar-shell) footer {
-  max-width: 980px;
+  max-width: 1080px;
 }
 
 .radar-latest,
 .radar-brief {
   background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 12px;
+  border: 1px solid var(--blue-border);
+  border-left: 4px solid var(--blue);
+  border-radius: var(--radius);
   box-shadow: var(--shadow-sm);
-  margin-top: 2rem;
+  margin-top: 0;
   padding: clamp(1.35rem, 3vw, 2.2rem);
 }
 

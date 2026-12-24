@@ -24,7 +24,7 @@ ARTICLES_DIR = ROOT / "journal-club" / "articles"
 INDEX_FILE = ROOT / "journal-club" / "index.html"
 START_MARKER = "<!-- JOURNAL_POSTS_START -->"
 END_MARKER = "<!-- JOURNAL_POSTS_END -->"
-VERSION = "20261224-nogray"
+VERSION = "20261224-portal"
 SITE_HOST = "bio-jasperoa.github.io"
 CATEGORY_NAMES = {
     "development-virtual-embryos": "Development & Virtual Embryos",
@@ -360,9 +360,9 @@ def full_navigation() -> str:
     return '''<nav aria-label="Primary navigation">
         <a href="/#about">About</a>
         <a href="/#services">Interests</a>
-        <a href="/#news">News</a>
         <a href="/#publications">Publications</a>
         <a href="/#projects">Projects</a>
+        <a href="/#news">News</a>
         <a href="/#honors">Honors</a>
         <a href="/#education">Education</a>
         <span class="nav-divider" aria-hidden="true"></span>
@@ -439,7 +439,7 @@ def build_article(meta: dict, body: str, slug: str, *, root: Path = ROOT,
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{description}">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#08183a">
   <title>{title} | Journal Club</title>
   <link rel="stylesheet" href="/styles.css?v={VERSION}">
   <link rel="stylesheet" href="/nav-emphasis.css?v={VERSION}">
@@ -457,17 +457,25 @@ def build_article(meta: dict, body: str, slug: str, *, root: Path = ROOT,
       {full_navigation()}
     </header>
     <article class="jc-article-shell" data-content-mode="{esc(meta['content_mode'])}">
-      <a class="back-link" href="/journal-club/">← Journal Club</a>
-      <p class="eyebrow">Journal Club · <time>{published}</time></p>
-      <h1>{title}</h1>
-      {meta_html}
-      <div class="jc-tags">{category_markup(meta)}{topic_html}</div>
-      {summary}
-      {resources}
-      <div class="jc-article-body">{article_html}</div>
-      {preview}
+      <header class="subpage-banner">
+        <div class="subpage-banner-inner">
+          <a class="back-link" href="/journal-club/">← Journal Club</a>
+          <p class="eyebrow">Journal Club · <time>{published}</time></p>
+          <h1>{title}</h1>
+          {meta_html}
+          <div class="jc-tags">{category_markup(meta)}{topic_html}</div>
+        </div>
+      </header>
+      <div class="jc-article-main">
+        {summary}
+        {resources}
+        <div class="jc-article-body">{article_html}</div>
+        {preview}
+      </div>
     </article>
-    <footer><p>© 2026 Song Jie</p><a href="/journal-club/">Journal Club →</a></footer>
+    <div class="site-footer-wrap">
+      <footer><p>© 2026 Song Jie</p><a href="/journal-club/">Journal Club →</a></footer>
+    </div>
   </main>
 </body>
 </html>'''

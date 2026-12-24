@@ -4,24 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Song Jie — AI-Enabled Drug Discovery and Development">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#08183a">
   <title>Song Jie | Academic Profile</title>
-  <link rel="stylesheet" href="styles.css?v=20261224-nogray">
-  <link rel="stylesheet" href="nav-emphasis.css?v=20261224-nogray">
-  <link rel="stylesheet" href="featured-article.css?v=20261224-nogray">
+  <link rel="stylesheet" href="styles.css?v=20261224-portal">
+  <link rel="stylesheet" href="nav-emphasis.css?v=20261224-portal">
+  <link rel="stylesheet" href="featured-article.css?v=20261224-portal">
 </head>
 <body>
   <main>
     <header class="site-header">
       <a class="wordmark" href="#top">Song Jie</a>
       <nav aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#services">Interests</a>
-        <a href="#news">News</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#honors">Honors</a>
-        <a href="#education">Education</a>
+        <a href="#about" data-spy-link>About</a>
+        <a href="#services" data-spy-link>Interests</a>
+        <a href="#publications" data-spy-link>Publications</a>
+        <a href="#projects" data-spy-link>Projects</a>
+        <a href="#news" data-spy-link>News</a>
+        <a href="#honors" data-spy-link>Honors</a>
+        <a href="#education" data-spy-link>Education</a>
         <span class="nav-divider" aria-hidden="true"></span>
         <a class="nav-blog" href="/blog/">Blog</a>
         <a class="nav-tutorial" href="/tutorial/">Tutorial</a>
@@ -31,18 +31,28 @@
       </nav>
     </header>
 
-    <div id="top" class="page-shell">
-      <section class="intro" aria-labelledby="intro-title">
-        <p class="eyebrow">AI-Enabled Drug Discovery · Multi-Omics · Virtual Cells &amp; Embryos</p>
-        <h1 id="intro-title">Song Jie</h1>
-        <div class="role-meta">
-          <strong>PhD Student</strong>
-          <span>School of Life Sciences, Westlake University</span>
-          <span>PhD laboratory: Professor Xiaodong Liu’s laboratory · Joined November 2026</span>
+    <section id="top" class="hero-banner" aria-labelledby="intro-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-domains">
+            <span class="hero-domain-pill">AI-Enabled Drug Discovery</span>
+            <span class="hero-domain-pill">Multi-Omics</span>
+            <span class="hero-domain-pill">Virtual Cells &amp; Embryos</span>
+          </div>
+          <h1 id="intro-title">Song Jie</h1>
+          <div class="hero-affiliation">
+            <div class="hero-role-line">
+              <strong>PhD Student</strong>
+              <span>School of Life Sciences, Westlake University</span>
+            </div>
+            <div class="hero-lab-line">PhD laboratory: Professor Xiaodong Liu’s laboratory · Joined November 2026</div>
+          </div>
+          <p class="lead">I explore how artificial intelligence can support the drug development pipeline—from understanding disease mechanisms and discovering therapeutic targets to prioritizing interventions and predicting treatment responses. My research brings together computational biology, single-cell and spatial omics, and virtual cell and embryo models.</p>
         </div>
-        <p class="lead">I explore how artificial intelligence can support the drug development pipeline—from understanding disease mechanisms and discovering therapeutic targets to prioritizing interventions and predicting treatment responses. My research brings together computational biology, single-cell and spatial omics, and virtual cell and embryo models.</p>
-        <div class="intro-meta">
-          <div class="profile-links" aria-label="Academic profiles and contact">
+
+        <aside class="hero-card" aria-label="Academic profiles and channels">
+          <p class="hero-card-heading">Academic Profiles &amp; Contact</p>
+          <div class="profile-links">
             <a class="profile-link" href="mailto:jasperoa@outlook.com">
               <span class="profile-label">Email</span>
               <span class="profile-value">jasperoa@outlook.com</span>
@@ -60,29 +70,180 @@
               <span class="profile-value">Bio-JasperOA ↗</span>
             </a>
           </div>
-        </div>
-      </section>
+          <div class="hero-channels">
+            <a class="hero-channel-btn" href="/journal-club/">
+              <span>Critical Reading</span>
+              <strong>Journal Club →</strong>
+            </a>
+            <a class="hero-channel-btn" href="/statgen-radar/">
+              <span>Daily Literature</span>
+              <strong>AI4Life Radar →</strong>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
 
-      <section id="about" class="content-section">
-        <header><h2>About Me</h2></header>
-        <div class="section-body prose">
+    <div class="page-shell">
+      <section id="about" class="content-section" data-spy-section>
+        <div class="section-header">
+          <div class="section-title-group">
+            <p class="eyebrow">Profile</p>
+            <h2>About Me</h2>
+          </div>
+        </div>
+        <div class="about-card">
           <p>Jie Song is a PhD student in Professor Xiaodong Liu’s laboratory at Westlake University. His overarching research interest is the use of AI-powered tools to make pharmaceutical research more efficient and biologically informed across the drug discovery and development pipeline. He is particularly interested in connecting genetics, single-cell and spatial multi-omics, and computational models to uncover disease mechanisms, identify and prioritize therapeutic targets, inform therapeutic design, and anticipate treatment responses. His research experience spans statistical genetics, somatic variation analysis, and virtual embryo modelling, providing complementary perspectives on molecular, cellular, and tissue-level biology.</p>
         </div>
       </section>
 
-      <section id="services" class="content-section">
-        <header><h2>Research Interests</h2></header>
-        <div class="section-body clean-list">
-          <article><h3>AI-enabled drug discovery</h3><p>Connecting computational evidence across target identification, validation, therapeutic prioritization, and drug-response prediction.</p></article>
-          <article><h3>Disease mechanisms &amp; target discovery</h3><p>Integrating genetics and multi-omics evidence to understand disease biology and uncover actionable therapeutic hypotheses.</p></article>
-          <article><h3>Single-cell &amp; spatial multi-omics</h3><p>Resolving cellular heterogeneity, tissue microenvironments, and context-specific treatment responses.</p></article>
-          <article><h3>Virtual cells &amp; embryos</h3><p>Developing computational representations of cellular states and developmental dynamics to support mechanistic modelling and intervention studies.</p></article>
+      <section id="services" class="content-section" data-spy-section>
+        <div class="section-header">
+          <div class="section-title-group">
+            <p class="eyebrow">Research Pillars</p>
+            <h2>Research Interests</h2>
+          </div>
+        </div>
+        <div class="interests-grid">
+          <article class="interest-card">
+            <div class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 3 19 7 19 15 12 19 5 15 5 7 12 3"></polygon>
+                <circle cx="12" cy="11" r="2.5"></circle>
+                <path d="M12 19v3M19 7l2.5-1.5M5 7 2.5 5.5"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>AI-enabled drug discovery</h3>
+              <p>Connecting computational evidence across target identification, validation, therapeutic prioritization, and drug-response prediction.</p>
+            </div>
+          </article>
+          <article class="interest-card">
+            <div class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="2.5"></circle>
+                <circle cx="18" cy="6" r="2.5"></circle>
+                <circle cx="12" cy="18" r="2.5"></circle>
+                <circle cx="12" cy="11" r="2"></circle>
+                <path d="M8 7.5 10.3 9.7M16 7.5 13.7 9.7M12 13v2.5"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>Disease mechanisms &amp; target discovery</h3>
+              <p>Integrating genetics and multi-omics evidence to understand disease biology and uncover actionable therapeutic hypotheses.</p>
+            </div>
+          </article>
+          <article class="interest-card">
+            <div class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3.5" y="3.5" width="7" height="7" rx="1.5"></rect>
+                <rect x="13.5" y="3.5" width="7" height="7" rx="1.5"></rect>
+                <rect x="3.5" y="13.5" width="7" height="7" rx="1.5"></rect>
+                <circle cx="17" cy="17" r="3.5"></circle>
+              </svg>
+            </div>
+            <div>
+              <h3>Single-cell &amp; spatial multi-omics</h3>
+              <p>Resolving cellular heterogeneity, tissue microenvironments, and context-specific treatment responses.</p>
+            </div>
+          </article>
+          <article class="interest-card">
+            <div class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8.5"></circle>
+                <ellipse cx="12" cy="12" rx="8.5" ry="3.6"></ellipse>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </div>
+            <div>
+              <h3>Virtual cells &amp; embryos</h3>
+              <p>Developing computational representations of cellular states and developmental dynamics to support mechanistic modelling and intervention studies.</p>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section id="news" class="content-section">
-        <header><h2>News</h2></header>
-        <div class="section-body dated-list">
+      <section id="publications" class="content-section" data-spy-section>
+        <div class="section-header">
+          <div class="section-title-group">
+            <p class="eyebrow">Peer-Reviewed Output</p>
+            <h2>Publications</h2>
+          </div>
+        </div>
+        <div class="publication-list">
+          <article class="publication-item">
+            <div class="publication-meta"><time datetime="2026-11-06">2026</time><span>Co-first author</span></div>
+            <p class="publication-citation">Jin, M.<sup>†</sup>, <strong>Song, J.</strong><sup>†</sup>, Xin, Y., Tan, Q., Qin, Z., Wang, Z., &amp; Zhang, L. Resolving melanoma heterogeneity at single-cell resolution: implications for target discovery and therapy resistance. <em>British Journal of Pharmacology</em> (2026). Published online November 6, 2026.</p>
+            <div class="publication-footer">
+              <a class="doi-link" href="https://doi.org/10.1111/bph.70742" target="_blank" rel="noreferrer">https://doi.org/10.1111/bph.70742 ↗</a>
+              <p class="contribution-note"><sup>†</sup> Equal contribution (co-first authors).</p>
+            </div>
+          </article>
+          <article class="publication-item">
+            <div class="publication-meta"><time datetime="2026">2026</time><span>First author</span><span class="featured-article-label">#Featured Article</span></div>
+            <p class="publication-citation"><strong>Song, J.</strong>, Tang, S., Guo, Y., Hong, C., &amp; Song, T. The gut-heart dialogue: an epigenetic perspective on myocardial infarction. <em>npj Biofilms and Microbiomes</em> <strong>12</strong>, 100 (2026).</p>
+            <div class="publication-footer">
+              <a class="doi-link" href="https://doi.org/10.1038/s41522-026-00974-0" target="_blank" rel="noreferrer">https://doi.org/10.1038/s41522-026-00974-0 ↗</a>
+            </div>
+          </article>
+          <article class="publication-item">
+            <div class="publication-meta"><time datetime="2025">2025</time><span>Co-first author</span></div>
+            <p class="publication-citation">Li, Z.<sup>†</sup>, <strong>Song, J.</strong><sup>†</sup>, Zhao, X., Wang, K., Liang, Y., Zhang, L., Guo, B., &amp; Jiang, W. Mito-nanozyme: mitochondria-targeted nanozyme for cancer therapy. <em>Coordination Chemistry Reviews</em> <strong>542</strong>, 216899 (2025).</p>
+            <div class="publication-footer">
+              <a class="doi-link" href="https://doi.org/10.1016/j.ccr.2025.216899" target="_blank" rel="noreferrer">https://doi.org/10.1016/j.ccr.2025.216899 ↗</a>
+              <p class="contribution-note"><sup>†</sup> Equal contribution (co-first authors).</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="content-section" data-spy-section>
+        <div class="section-header">
+          <div class="section-title-group">
+            <p class="eyebrow">Open-Source Software</p>
+            <h2>Selected Projects &amp; Software</h2>
+          </div>
+        </div>
+        <div class="software-grid">
+          <article class="software-card">
+            <div class="software-card-top">
+              <div class="software-card-badges">
+                <time class="software-year" datetime="2026">2026</time>
+                <span class="software-stack">Python · Rust</span>
+              </div>
+              <h3>PANACEA</h3>
+              <p class="software-subtitle">Pan-omic Active Neural-structural and Conformal Empirical-Bayes Architecture</p>
+            </div>
+            <div class="software-card-body">
+              <p>An open-source Python/PyTorch and native Rust framework for closed-loop <em>ex vivo</em> microfluidic drug-panel design, multimodal neural-structural prior construction, heavy-tailed Bayesian 4-parameter Hill dose–response reconstruction, and split-conformal therapy prioritization.</p>
+              <a class="doi-link" href="https://github.com/Bio-JasperOA/PANACEA" target="_blank" rel="noreferrer">https://github.com/Bio-JasperOA/PANACEA ↗</a>
+            </div>
+          </article>
+          <article class="software-card">
+            <div class="software-card-top">
+              <div class="software-card-badges">
+                <time class="software-year" datetime="2026">2026</time>
+                <span class="software-stack">Python · Rust</span>
+              </div>
+              <h3>StemRoute</h3>
+              <p class="software-subtitle">Dual-Subspace Conservation Routing and Single-Cell Optimal Transport for Virtual Human Pluripotent Stem Cells</p>
+            </div>
+            <div class="software-card-body">
+              <p>An open-source Python/PyTorch and zero-dependency native Rust library and CLI for single-cell perturbation modeling, combining chunked sparse AnnData streaming, orthogonal gradient-decoupled subspace routing, and entropic Sinkhorn optimal transport to synthesize perturbed single-cell populations.</p>
+              <a class="doi-link" href="https://github.com/Bio-JasperOA/StemRoute" target="_blank" rel="noreferrer">https://github.com/Bio-JasperOA/StemRoute ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="news" class="content-section" data-spy-section>
+        <div class="section-header">
+          <div class="section-title-group">
+            <p class="eyebrow">Milestones</p>
+            <h2>News</h2>
+          </div>
+        </div>
+        <div class="timeline-list">
           <article><time datetime="2026-11">Nov 2026</time><div><h3>Jie Joined Professor Xiaodong Liu’s Laboratory</h3><p>Following his PhD rotations, Jie formally joined Professor Xiaodong Liu’s Cellular Reprogramming and Developmental Regenerative Medicine Laboratory for his doctoral research.</p></div></article>
           <article><time datetime="2026-10">Oct–Nov 2026</time><div><h3>Rotation in Professor Yanmei Dou’s Laboratory</h3><p>Worked on an Alzheimer’s disease single-nucleus ATAC-seq project investigating cell-type-specific short tandem repeat (STR) variation and somatic mosaicism.</p></div></article>
           <article><time datetime="2026-09">Sep–Oct 2026</time><div><h3>Rotation in Professor Xiaodong Liu’s Laboratory</h3><p>Rotated in Professor Xiaodong Liu’s laboratory, exploring computational models of embryonic development using single-cell and spatial transcriptomic data.</p></div></article>
@@ -93,108 +254,59 @@
         </div>
       </section>
 
-      <section id="publications" class="content-section">
-        <header><h2>Publications</h2></header>
-        <div class="section-body publication-list">
-          <article class="publication-item">
-            <div class="publication-meta"><time datetime="2026-11-06">2026</time><span>Co-first author</span></div>
-            <div>
-              <p class="publication-citation">Jin, M.<sup>†</sup>, <strong>Song, J.</strong><sup>†</sup>, Xin, Y., Tan, Q., Qin, Z., Wang, Z., &amp; Zhang, L. Resolving melanoma heterogeneity at single-cell resolution: implications for target discovery and therapy resistance. <em>British Journal of Pharmacology</em> (2026). Published online November 6, 2026.</p>
-              <a class="doi-link" href="https://doi.org/10.1111/bph.70742" target="_blank" rel="noreferrer">https://doi.org/10.1111/bph.70742 ↗</a>
-              <p class="contribution-note"><sup>†</sup> Equal contribution (co-first authors).</p>
-            </div>
+      <section id="honors" class="content-section" data-spy-section>
+        <div class="section-header">
+          <div class="section-title-group">
+            <p class="eyebrow">Recognition</p>
+            <h2>Honors &amp; Awards</h2>
+          </div>
+        </div>
+        <div class="honors-grid">
+          <article class="honor-card">
+            <div class="honor-top"><time datetime="2026">2026</time><span class="honor-medal-tag">Gold Medal</span></div>
+            <h3>Gold Medal · 2026 iGEM Competition</h3>
+            <p>Team: JLU-NBBMS · Role: Advisor</p>
           </article>
-          <article class="publication-item">
-            <div class="publication-meta"><time datetime="2026">2026</time><span>First author</span><span class="featured-article-label">#Featured Article</span></div>
-            <div>
-              <p class="publication-citation"><strong>Song, J.</strong>, Tang, S., Guo, Y., Hong, C., &amp; Song, T. The gut-heart dialogue: an epigenetic perspective on myocardial infarction. <em>npj Biofilms and Microbiomes</em> <strong>12</strong>, 100 (2026).</p>
-              <a class="doi-link" href="https://doi.org/10.1038/s41522-026-00974-0" target="_blank" rel="noreferrer">https://doi.org/10.1038/s41522-026-00974-0 ↗</a>
-            </div>
+          <article class="honor-card">
+            <div class="honor-top"><time datetime="2026">2026</time></div>
+            <h3>Jie Awarded Jilin University Outstanding Bachelor’s Thesis</h3>
+            <p>Supervisor: Professor Xia Chen</p>
           </article>
-          <article class="publication-item">
-            <div class="publication-meta"><time datetime="2025">2025</time><span>Co-first author</span></div>
-            <div>
-              <p class="publication-citation">Li, Z.<sup>†</sup>, <strong>Song, J.</strong><sup>†</sup>, Zhao, X., Wang, K., Liang, Y., Zhang, L., Guo, B., &amp; Jiang, W. Mito-nanozyme: mitochondria-targeted nanozyme for cancer therapy. <em>Coordination Chemistry Reviews</em> <strong>542</strong>, 216899 (2025).</p>
-              <a class="doi-link" href="https://doi.org/10.1016/j.ccr.2025.216899" target="_blank" rel="noreferrer">https://doi.org/10.1016/j.ccr.2025.216899 ↗</a>
-              <p class="contribution-note"><sup>†</sup> Equal contribution (co-first authors).</p>
+          <article class="honor-card">
+            <div class="honor-top"><time datetime="2026">2026</time></div>
+            <h3>Outstanding Completion · Jilin University Undergraduate Research Training Program</h3>
+            <p>Supervisor: Professor Jing Li</p>
+          </article>
+          <article class="honor-card">
+            <div class="honor-top"><time datetime="2023-11">2023</time><span class="honor-medal-tag">Gold Medal</span></div>
+            <h3>Gold Medal · 2023 iGEM Competition</h3>
+            <p>Team: CJUH-JLU-China</p>
+          </article>
+          <article class="honor-card is-featured-honor">
+            <div class="honor-top"><time datetime="2025-11">2025</time><span class="honor-medal-tag">Gold Medal · Special Prize Nominee × 2</span></div>
+            <h3>Gold Medal &amp; Two Special Prize Nominations · 2025 iGEM Competition</h3>
+            <p>Team: JLU-NBBMS</p>
+            <div class="jamboree-marker">
+              <span>Participant</span>
+              <strong>2025 Grand Jamboree · Paris, France</strong>
+            </div>
+            <div class="nomination-highlight">
+              <strong>Special Prize Nominee × 2</strong>
+              <span>Best Biomanufacturing Project</span>
+              <span>Best Integrated Human Practices</span>
             </div>
           </article>
         </div>
       </section>
 
-      <section id="projects" class="content-section">
-        <header><h2>Selected Projects &amp; Software</h2></header>
-        <div class="section-body publication-list">
-          <article class="publication-item">
-            <div class="publication-meta"><time datetime="2026">2026</time><span>Python · Rust</span></div>
-            <div>
-              <p class="publication-citation"><strong>PANACEA</strong> — Pan-omic Active Neural-structural and Conformal Empirical-Bayes Architecture. An open-source Python/PyTorch and native Rust framework for closed-loop <em>ex vivo</em> microfluidic drug-panel design, multimodal neural-structural prior construction, heavy-tailed Bayesian 4-parameter Hill dose–response reconstruction, and split-conformal therapy prioritization.</p>
-              <a class="doi-link" href="https://github.com/Bio-JasperOA/PANACEA" target="_blank" rel="noreferrer">https://github.com/Bio-JasperOA/PANACEA ↗</a>
-            </div>
-          </article>
-          <article class="publication-item">
-            <div class="publication-meta"><time datetime="2026">2026</time><span>Python · Rust</span></div>
-            <div>
-              <p class="publication-citation"><strong>StemRoute</strong> — Dual-Subspace Conservation Routing and Single-Cell Optimal Transport for Virtual Human Pluripotent Stem Cells. An open-source Python/PyTorch and zero-dependency native Rust library and CLI for single-cell perturbation modeling, combining chunked sparse AnnData streaming, orthogonal gradient-decoupled subspace routing, and entropic Sinkhorn optimal transport to synthesize perturbed single-cell populations.</p>
-              <a class="doi-link" href="https://github.com/Bio-JasperOA/StemRoute" target="_blank" rel="noreferrer">https://github.com/Bio-JasperOA/StemRoute ↗</a>
-            </div>
-          </article>
+      <section id="education" class="content-section" data-spy-section>
+        <div class="section-header">
+          <div class="section-title-group">
+            <p class="eyebrow">Academic Trajectory</p>
+            <h2>Education</h2>
+          </div>
         </div>
-      </section>
-
-      <section id="honors" class="content-section">
-        <header><h2>Honors &amp; Awards</h2></header>
-        <div class="section-body dated-list honors-list">
-          <article>
-            <time datetime="2026">2026</time>
-            <div>
-              <h3>Gold Medal · 2026 iGEM Competition</h3>
-              <p>Team: JLU-NBBMS · Role: Advisor</p>
-            </div>
-          </article>
-          <article>
-            <time datetime="2026">2026</time>
-            <div>
-              <h3>Jie Awarded Jilin University Outstanding Bachelor’s Thesis</h3>
-              <p>Supervisor: Professor Xia Chen</p>
-            </div>
-          </article>
-          <article>
-            <time datetime="2026">2026</time>
-            <div>
-              <h3>Outstanding Completion · Jilin University Undergraduate Research Training Program</h3>
-              <p>Supervisor: Professor Jing Li</p>
-            </div>
-          </article>
-          <article>
-            <time datetime="2025-11">2025</time>
-            <div>
-              <h3>Gold Medal &amp; Two Special Prize Nominations · 2025 iGEM Competition</h3>
-              <p>Team: JLU-NBBMS</p>
-              <div class="jamboree-marker">
-                <span>Participant</span>
-                <strong>2025 Grand Jamboree · Paris, France</strong>
-              </div>
-              <div class="nomination-highlight">
-                <strong>Special Prize Nominee × 2</strong>
-                <span>Best Biomanufacturing Project</span>
-                <span>Best Integrated Human Practices</span>
-              </div>
-            </div>
-          </article>
-          <article>
-            <time datetime="2023-11">2023</time>
-            <div>
-              <h3>Gold Medal · 2023 iGEM Competition</h3>
-              <p>Team: CJUH-JLU-China</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="education" class="content-section">
-        <header><h2>Education</h2></header>
-        <div class="section-body dated-list education-list">
+        <div class="timeline-list">
           <article><time datetime="2026-11">Nov 2026–Present</time><div><h3>Joined Professor Xiaodong Liu’s Laboratory</h3><p>Cellular Reprogramming and Developmental Regenerative Medicine Laboratory, School of Life Sciences, Westlake University</p><p class="supervisor">Supervisor: Professor Xiaodong Liu</p></div></article>
           <article><time datetime="2026-10">Oct–Nov 2026</time><div><h3>Rotation in Professor Yanmei Dou’s Laboratory</h3><p>Professor Yanmei Dou’s laboratory, School of Life Sciences, Westlake University</p><p class="supervisor">Project: Alzheimer’s disease snATAC-seq and cell-type-specific STR variation</p></div></article>
           <article><time datetime="2026-09">Sep–Oct 2026</time><div><h3>Rotation in Professor Xiaodong Liu’s Laboratory</h3><p>Cellular Reprogramming and Developmental Regenerative Medicine Laboratory, School of Life Sciences, Westlake University</p><p class="supervisor">Supervisor: Professor Xiaodong Liu · Project: Virtual Embryo</p></div></article>
@@ -206,23 +318,54 @@
       </section>
 
       <section id="academic-service" class="content-section">
-        <header><h2>Academic Service</h2></header>
-        <div class="section-body dated-list">
-          <article>
+        <div class="section-header">
+          <div class="section-title-group">
+            <p class="eyebrow">Peer Review</p>
+            <h2>Academic Service</h2>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-role">
             <time datetime="2026">2026</time>
-            <div>
-              <h3>Ad hoc Reviewer</h3>
-              <p><em>npj Science of Food</em> · <em>Scientific Reports</em> · <em>Cardiovascular Drugs and Therapy</em></p>
-            </div>
-          </article>
+            <h3>Ad hoc Reviewer</h3>
+          </div>
+          <div class="service-journals">
+            <span class="service-journal-pill">npj Science of Food</span>
+            <span class="service-journal-pill">Scientific Reports</span>
+            <span class="service-journal-pill">Cardiovascular Drugs and Therapy</span>
+          </div>
         </div>
       </section>
     </div>
 
-    <footer>
-      <p>© 2026 Song Jie</p>
-      <a href="#top">Back to top ↑</a>
-    </footer>
+    <div class="site-footer-wrap">
+      <footer>
+        <p>© 2026 Song Jie</p>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </div>
   </main>
+
+  <script>
+    (function () {
+      var links = Array.from(document.querySelectorAll('[data-spy-link]'));
+      var sections = Array.from(document.querySelectorAll('[data-spy-section]'));
+      if (!('IntersectionObserver' in window) || !links.length || !sections.length) return;
+      var byId = {};
+      links.forEach(function (link) {
+        var id = (link.getAttribute('href') || '').replace(/^#/, '');
+        if (id) byId[id] = link;
+      });
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var active = byId[entry.target.id];
+          if (!active) return;
+          links.forEach(function (item) { item.classList.toggle('is-active', item === active); });
+        });
+      }, { rootMargin: '-20% 0px -68% 0px', threshold: 0 });
+      sections.forEach(function (section) { observer.observe(section); });
+    })();
+  </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 28px;
+  margin-top: 0;
 }
 
 .jc-filters button {
@@ -80,17 +80,19 @@
 
 .jc-card {
   background: var(--surface);
-  border: 1px solid var(--line);
+  border: 1px solid var(--blue-border);
+  border-left: 4px solid var(--blue);
   border-radius: var(--radius);
   box-shadow: var(--shadow-sm);
   min-width: 0;
-  padding: 22px 24px;
-  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+  padding: 24px 26px;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
 }
 
 .jc-card:hover {
-  border-color: var(--blue-border);
+  border-color: var(--blue);
   box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
 }
 
 .jc-card-meta {
@@ -215,38 +217,59 @@
 }
 
 .jc-article-shell {
-  margin: 0 auto;
-  max-width: 880px;
-  padding: 56px 28px 96px;
+  margin: 0;
+  padding: 0;
 }
 
-.jc-article-shell > h1 {
-  font-size: clamp(28px, 4.2vw, 38px);
-  line-height: 1.2;
-  max-width: 820px;
+.jc-article-main {
+  margin: 0 auto;
+  max-width: 1080px;
+  padding: 44px 28px 92px;
+}
+
+.subpage-banner h1 {
+  max-width: 920px;
   overflow-wrap: anywhere;
 }
 
 .jc-paper-meta {
-  border-bottom: 1px solid var(--line);
-  color: var(--muted);
+  border-top: 1px solid rgba(147, 197, 253, 0.22);
+  color: #dbeafe;
   display: flex;
   flex-wrap: wrap;
   font-size: 13.5px;
   gap: 8px 18px;
-  margin: 18px 0 16px;
+  margin: 20px 0 16px;
   overflow-wrap: anywhere;
-  padding-bottom: 18px;
+  padding-top: 16px;
 }
 
 .jc-paper-meta a {
-  color: var(--blue);
-  font-weight: 600;
+  color: #93c5fd;
+  font-weight: 650;
 }
 
 .jc-paper-meta a:hover {
+  color: #ffffff;
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.subpage-banner .jc-tag {
+  background: rgba(37, 99, 235, 0.36);
+  border-color: rgba(147, 197, 253, 0.36);
+  color: #eff6ff;
+}
+
+.subpage-banner .jc-tag.jc-category {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--navy-deep);
+  font-weight: 700;
+}
+
+.subpage-banner .jc-category-note {
+  color: #bfdbfe;
 }
 
 .jc-article-summary {
@@ -483,8 +506,8 @@
 }
 
 @media (max-width: 720px) {
-  .jc-article-shell {
-    padding: 40px 20px 72px;
+  .jc-article-main {
+    padding: 34px 20px 68px;
   }
 
   .jc-article-body {

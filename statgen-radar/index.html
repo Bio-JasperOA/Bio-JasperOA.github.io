@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="AI for Life Science Radar — top-journal articles and bioRxiv/arXiv preprints selected by Song Jie">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#08183a">
   <title>AI for Life Science Radar | Song Jie</title>
-  <link rel="stylesheet" href="../styles.css?v=20261224-nogray">
-  <link rel="stylesheet" href="../nav-emphasis.css?v=20261224-nogray">
-  <link rel="stylesheet" href="radar.css?v=20261224-nogray">
-  <link rel="stylesheet" href="journal-index.css?v=20261224-nogray">
+  <link rel="stylesheet" href="../styles.css?v=20261224-portal">
+  <link rel="stylesheet" href="../nav-emphasis.css?v=20261224-portal">
+  <link rel="stylesheet" href="radar.css?v=20261224-portal">
+  <link rel="stylesheet" href="journal-index.css?v=20261224-portal">
 </head>
 <body>
   <main>
@@ -18,9 +18,9 @@
       <nav aria-label="Primary navigation">
         <a href="/#about">About</a>
         <a href="/#services">Interests</a>
-        <a href="/#news">News</a>
         <a href="/#publications">Publications</a>
         <a href="/#projects">Projects</a>
+        <a href="/#news">News</a>
         <a href="/#honors">Honors</a>
         <a href="/#education">Education</a>
         <span class="nav-divider" aria-hidden="true"></span>
@@ -32,12 +32,16 @@
       </nav>
     </header>
 
-    <div class="collection-shell radar-shell">
-      <a class="back-link" href="/">← Home</a>
-      <p class="eyebrow">Literature Intelligence</p>
-      <h1>AI for Life Science Radar</h1>
-      <p class="collection-description">Daily monitoring of top-journal articles and bioRxiv/arXiv preprints in AI for life science, with emphasis on foundation models, virtual embryos, developmental biology, and single-cell and spatial omics.</p>
+    <section class="subpage-banner">
+      <div class="subpage-banner-inner">
+        <a class="back-link" href="/">← Home</a>
+        <p class="eyebrow">Literature Intelligence</p>
+        <h1>AI for Life Science Radar</h1>
+        <p class="collection-description">Daily monitoring of top-journal articles and bioRxiv/arXiv preprints in AI for life science, with emphasis on foundation models, virtual embryos, developmental biology, and single-cell and spatial omics.</p>
+      </div>
+    </section>
 
+    <div class="collection-shell radar-shell">
       <section id="latest" class="radar-latest" aria-live="polite"><p class="notice-label">Loading latest brief…</p></section>
 
       <section class="radar-archive-section">
@@ -68,12 +72,13 @@
         </div>
         <div class="journal-pagination" aria-label="Literature index pagination"><p id="journal-page-summary" aria-live="polite">Loading…</p><div class="journal-page-controls"><button id="journal-prev" type="button">← Previous</button><span id="journal-page-number">Page 1</span><button id="journal-next" type="button">Next →</button></div></div>
       </section>
-
     </div>
 
-    <footer><p>© 2026 Song Jie</p><a href="/">Return home →</a></footer>
+    <div class="site-footer-wrap">
+      <footer><p>© 2026 Song Jie</p><a href="/">Return home →</a></footer>
+    </div>
   </main>
-  <script src="radar.js?v=20260902-ai4life-fix" defer></script>
-  <script src="journal-index.js?v=20260907-chronology" defer></script>
+  <script src="radar.js?v=20261224-portal" defer></script>
+  <script src="journal-index.js?v=20261224-portal" defer></script>
 </body>
 </html>

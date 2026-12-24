@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="scFoundation combines transcriptome-scale pretraining with a read-depth-aware reconstruction task. This reading examines its architecture, quantitative evidence and practical value as a cell-state encoder, while separating representation learning from developmental simulation.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#08183a">
   <title>Large-scale foundation model on single-cell transcriptomics | Journal Club</title>
-  <link rel="stylesheet" href="/styles.css?v=20261224-nogray">
-  <link rel="stylesheet" href="/nav-emphasis.css?v=20261224-nogray">
-  <link rel="stylesheet" href="/journal-club/journal-club.css?v=20261224-nogray">
-  <script src="/journal-club/journal-club.js?v=20261224-nogray" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261224-portal">
+  <link rel="stylesheet" href="/nav-emphasis.css?v=20261224-portal">
+  <link rel="stylesheet" href="/journal-club/journal-club.css?v=20261224-portal">
+  <script src="/journal-club/journal-club.js?v=20261224-portal" defer></script>
   <script>
     window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']]}};
   </script>
@@ -22,9 +22,9 @@
       <nav aria-label="Primary navigation">
         <a href="/#about">About</a>
         <a href="/#services">Interests</a>
-        <a href="/#news">News</a>
         <a href="/#publications">Publications</a>
         <a href="/#projects">Projects</a>
+        <a href="/#news">News</a>
         <a href="/#honors">Honors</a>
         <a href="/#education">Education</a>
         <span class="nav-divider" aria-hidden="true"></span>
@@ -36,14 +36,19 @@
       </nav>
     </header>
     <article class="jc-article-shell" data-content-mode="hybrid">
-      <a class="back-link" href="/journal-club/">← Journal Club</a>
-      <p class="eyebrow">Journal Club · <time>2026-09-07</time></p>
-      <h1>Large-scale foundation model on single-cell transcriptomics</h1>
-      <div class="jc-paper-meta"><span>Minsheng Hao, Jing Gong, Xin Zeng, Chiming Liu, Yucheng Guo, Xingyi Cheng, Taifeng Wang, Jianzhu Ma, Xuegong Zhang and Le Song</span><span>Nature Methods · 2024</span><span>Peer-reviewed; version of record published 6 June 2024</span><span>DOI: 10.1038/s41592-024-02305-7</span><a href="https://www.nature.com/articles/s41592-024-02305-7" target="_blank" rel="noopener noreferrer">Original paper ↗</a></div>
-      <div class="jc-tags"><span class="jc-tag jc-category">Biological Foundation Models</span><span class="jc-tag">single-cell</span><span class="jc-tag">representation-learning</span><span class="jc-tag">read-depth-aware-modeling</span><span class="jc-tag">perturbation-prediction</span><span class="jc-tag">human</span></div>
-      <p class="jc-article-summary">scFoundation combines transcriptome-scale pretraining with a read-depth-aware reconstruction task. This reading examines its architecture, quantitative evidence and practical value as a cell-state encoder, while separating representation learning from developmental simulation.</p>
-      <div class="jc-resources"><div class="jc-resource-links"><a class="jc-resource-link" href="/journal-club/assets/scfoundation/reading-notes.pdf" target="_blank" rel="noopener noreferrer">Open the full Journal Club reading notes</a><a class="jc-resource-link" href="/journal-club/assets/scfoundation/reading-notes.pdf" download>Download PDF</a></div></div>
-      <div class="jc-article-body"><h2 id="1-title">1. Title</h2>
+      <header class="subpage-banner">
+        <div class="subpage-banner-inner">
+          <a class="back-link" href="/journal-club/">← Journal Club</a>
+          <p class="eyebrow">Journal Club · <time>2026-09-07</time></p>
+          <h1>Large-scale foundation model on single-cell transcriptomics</h1>
+          <div class="jc-paper-meta"><span>Minsheng Hao, Jing Gong, Xin Zeng, Chiming Liu, Yucheng Guo, Xingyi Cheng, Taifeng Wang, Jianzhu Ma, Xuegong Zhang and Le Song</span><span>Nature Methods · 2024</span><span>Peer-reviewed; version of record published 6 June 2024</span><span>DOI: 10.1038/s41592-024-02305-7</span><a href="https://www.nature.com/articles/s41592-024-02305-7" target="_blank" rel="noopener noreferrer">Original paper ↗</a></div>
+          <div class="jc-tags"><span class="jc-tag jc-category">Biological Foundation Models</span><span class="jc-tag">single-cell</span><span class="jc-tag">representation-learning</span><span class="jc-tag">read-depth-aware-modeling</span><span class="jc-tag">perturbation-prediction</span><span class="jc-tag">human</span></div>
+        </div>
+      </header>
+      <div class="jc-article-main">
+        <p class="jc-article-summary">scFoundation combines transcriptome-scale pretraining with a read-depth-aware reconstruction task. This reading examines its architecture, quantitative evidence and practical value as a cell-state encoder, while separating representation learning from developmental simulation.</p>
+        <div class="jc-resources"><div class="jc-resource-links"><a class="jc-resource-link" href="/journal-club/assets/scfoundation/reading-notes.pdf" target="_blank" rel="noopener noreferrer">Open the full Journal Club reading notes</a><a class="jc-resource-link" href="/journal-club/assets/scfoundation/reading-notes.pdf" download>Download PDF</a></div></div>
+        <div class="jc-article-body"><h2 id="1-title">1. Title</h2>
 <p>This commentary concerns the <strong>2024 version of record</strong>, published in <em>Nature Methods</em> 21, 1481–1491, rather than an earlier preprint. The model is also named <strong>xTrimoscFoundationα</strong>. The central reading question is whether a pretrained expression representation can become a reusable component across biological tasks, and what further evidence would be needed before using that component in a virtual embryo. <a href="https://www.nature.com/articles/s41592-024-02305-7">Paper</a></p>
 <p>The numerical plots below were newly drawn from the publisher-hosted Supplementary Information; they are not copied paper figures or independently reproduced experiments. Implementation observations refer to the authors' repository at commit <code>397631c495eddf9ad6644fc00c6ea8139e651245</code>, inspected on 7 September 2026. No checkpoint was run for this commentary. <a href="https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41592-024-02305-7/MediaObjects/41592_2024_2305_MOESM1_ESM.pdf">Supplement</a> · <a href="https://github.com/biomap-research/scFoundation/tree/397631c495eddf9ad6644fc00c6ea8139e651245">Code snapshot</a></p>
 <p>Resources: <a href="https://www.nature.com/articles/s41592-024-02305-7">published article</a> · <a href="https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41592-024-02305-7/MediaObjects/41592_2024_2305_MOESM1_ESM.pdf">Supplementary Information</a> · <a href="https://doi.org/10.6084/m9.figshare.24049200">processed data and embeddings</a> · <a href="https://doi.org/10.5281/zenodo.8330924">archived code</a> · <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/db68f1c25678f72561ab7c97ce15d912-Abstract-Conference.html">xTrimoGene architecture paper</a>. Dataset accessions and collection manifests should be taken from the original article's Supplementary Data 1–2; this commentary does not substitute for a study-by-study overlap audit.</p>
@@ -241,14 +246,17 @@ h_i=e_{\mathrm{gene}}(g_i)+e_{\mathrm{value}}(x_i),
 </tr>
 </tbody>
 </table></div>
-      <details class="jc-pdf-preview">
+        <details class="jc-pdf-preview">
   <summary>Read PDF on this page</summary>
   <p class="jc-pdf-help">If the preview is unavailable, use the PDF link above to open the file directly.</p>
   <iframe class="jc-pdf-frame" data-jc-pdf-frame data-src="/journal-club/assets/scfoundation/reading-notes.pdf" title="PDF reading notes: Large-scale foundation model on single-cell transcriptomics" loading="lazy"></iframe>
   <noscript><p>Use the PDF link above to read this document.</p></noscript>
 </details>
+      </div>
     </article>
-    <footer><p>© 2026 Song Jie</p><a href="/journal-club/">Journal Club →</a></footer>
+    <div class="site-footer-wrap">
+      <footer><p>© 2026 Song Jie</p><a href="/journal-club/">Journal Club →</a></footer>
+    </div>
   </main>
 </body>
 </html>
