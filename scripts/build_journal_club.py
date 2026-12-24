@@ -24,7 +24,7 @@ ARTICLES_DIR = ROOT / "journal-club" / "articles"
 INDEX_FILE = ROOT / "journal-club" / "index.html"
 START_MARKER = "<!-- JOURNAL_POSTS_START -->"
 END_MARKER = "<!-- JOURNAL_POSTS_END -->"
-VERSION = "20261224-fresh"
+VERSION = "20261224-narrative"
 SITE_HOST = "bio-jasperoa.github.io"
 CATEGORY_NAMES = {
     "development-virtual-embryos": "Development & Virtual Embryos",
@@ -358,12 +358,12 @@ def render_body(body: str, *, root: Path, source: Path, slug: str) -> str:
 
 def full_navigation() -> str:
     return '''<nav aria-label="Primary navigation">
-        <a href="/">Home</a>
-        <a class="nav-journal-club" href="/journal-club/" aria-current="page">Journal Club</a>
+        <a href="/">About</a>
+        <a href="/journal-club/" aria-current="page">Journal Club</a>
         <a href="/statgen-radar/">AI4Life Radar</a>
-        <a class="nav-blog" href="/blog/">Blog</a>
-        <a class="nav-tutorial" href="/tutorial/">Tutorial</a>
-        <a class="nav-gallery" href="/gallery/">Gallery</a>
+        <a href="/blog/">Blog</a>
+        <a href="/tutorial/">Tutorial</a>
+        <a href="/gallery/">Gallery</a>
       </nav>'''
 
 
@@ -446,7 +446,7 @@ def build_article(meta: dict, body: str, slug: str, *, root: Path = ROOT,
 <body>
   <main>
     <header class="site-header">
-      <a class="wordmark" href="/">Song Jie</a>
+      <a class="wordmark" href="/">Jie Song</a>
       {full_navigation()}
     </header>
     <article class="jc-article-shell" data-content-mode="{esc(meta['content_mode'])}">
@@ -460,7 +460,7 @@ def build_article(meta: dict, body: str, slug: str, *, root: Path = ROOT,
       <div class="jc-article-body">{article_html}</div>
       {preview}
     </article>
-    <footer><p>© 2026 Song Jie</p><a href="/journal-club/">Journal Club →</a></footer>
+    <footer><p>© 2026 Jie Song</p><a href="/journal-club/">Journal Club</a></footer>
   </main>
 </body>
 </html>'''

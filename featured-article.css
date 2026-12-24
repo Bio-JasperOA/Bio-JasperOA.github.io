@@ -1,4 +1,3 @@
-.entry-side .featured-article-label {
-  color: var(--blue);
-  font-weight: 620;
+.featured-article-note {
+  font-weight: 700;
 }

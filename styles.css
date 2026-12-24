@@ -1,16 +1,23 @@
+/* ==========================================================================
+   Minimalist Single-Column Narrative Academic Stylesheet
+   Inspired by Jon Barron (jonbarron.info) & classic Stanford/Berkeley pages:
+   - Pure white canvas (#ffffff)
+   - Pure crisp black text (#111111) for all prose, headings, authors & venues
+   - Classic academic blue (#1772d0) strictly for clickable links (hover #d97706)
+   - Single narrow reading column, zero cards/boxes/sidebars/badges
+   ========================================================================== */
 :root {
   --paper: #ffffff;
-  --ink: #0d1b2a;
-  --body: #15283d;
-  --muted: #234975;
-  --blue: #0066cc;
-  --blue-hover: #004999;
-  --blue-soft: #f2f8ff;
-  --blue-border: rgba(0, 102, 204, 0.2);
-  --line: rgba(0, 102, 204, 0.14);
-  --line-soft: rgba(0, 102, 204, 0.08);
-  --soft: #f2f8ff;
-  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ink: #111111;
+  --body: #111111;
+  --muted: #111111;
+  --blue: #1772d0;
+  --blue-hover: #f09228;
+  --blue-soft: #f5f9ff;
+  --line: #e5e8ee;
+  --line-soft: #eef1f5;
+  --highlight: #ffffd8;
+  --sans: "Lato", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 *, *::before, *::after {
@@ -34,36 +41,31 @@ body {
 }
 
 a {
-  color: inherit;
+  color: var(--blue);
   text-decoration: none;
 }
 
-/* ==========================================================================
-   Clean, Breezy Pure-White Top Bar (Only 6 Site-Level Channels)
-   ========================================================================== */
+a:hover,
+a:focus-visible {
+  color: var(--blue-hover);
+}
+
+/* Quiet Top Navigation Inside the Reading Column */
 .site-header {
-  align-items: center;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--line);
+  align-items: baseline;
   display: flex;
-  gap: 24px;
-  height: 58px;
+  flex-wrap: wrap;
+  gap: 8px 20px;
   justify-content: space-between;
-  padding: 0 max(28px, calc((100% - 1100px) / 2));
-  position: sticky;
-  top: 0;
-  z-index: 30;
+  margin: 0 auto;
+  max-width: 760px;
+  padding: 36px 24px 0;
 }
 
 .wordmark {
   color: var(--ink);
-  flex-shrink: 0;
-  font-size: 16.5px;
-  font-weight: 680;
-  letter-spacing: -0.02em;
-  white-space: nowrap;
+  font-size: 15.5px;
+  font-weight: 700;
 }
 
 .wordmark:hover {
@@ -71,519 +73,232 @@ a {
 }
 
 .site-header nav {
-  align-items: center;
+  align-items: baseline;
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  gap: 6px 16px;
 }
 
 .site-header nav a {
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 500;
-  padding: 4px 0;
-  position: relative;
-  transition: color 0.15s ease;
-  white-space: nowrap;
+  color: var(--blue);
+  font-size: 14.5px;
+  font-weight: 400;
 }
 
 .site-header nav a:hover {
-  color: var(--blue);
+  color: var(--blue-hover);
 }
 
 .site-header nav a[aria-current="page"] {
-  color: var(--blue);
-  font-weight: 620;
-}
-
-.site-header nav a[aria-current="page"]::after {
-  background: var(--blue);
-  bottom: -2px;
-  content: "";
-  height: 2px;
-  left: 0;
-  position: absolute;
-  right: 0;
-}
-
-/* ==========================================================================
-   Two-Column Split Academic Layout (Sticky Left Profile + Open Right Content)
-   ========================================================================== */
-.profile-layout {
-  align-items: start;
-  display: grid;
-  gap: 64px;
-  grid-template-columns: 256px minmax(0, 1fr);
-  margin: 0 auto;
-  max-width: 1100px;
-  padding: 52px 28px 88px;
-}
-
-.profile-sidebar {
-  position: sticky;
-  top: 90px;
-}
-
-.sidebar-name {
   color: var(--ink);
-  font-size: 30px;
-  font-weight: 720;
-  letter-spacing: -0.03em;
-  line-height: 1.15;
+  font-weight: 700;
+}
+
+.home-page .site-header {
+  justify-content: flex-end;
+  padding-top: 30px;
+}
+
+/* Single Centered Reading Column */
+.narrative-page {
+  margin: 0 auto;
+  max-width: 760px;
+  padding: 22px 24px 72px;
+}
+
+.bio-section h1 {
+  color: var(--ink);
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  margin: 0 0 20px;
+}
+
+.bio-section p {
+  color: var(--ink);
+  font-size: 15.5px;
+  line-height: 1.74;
+  margin: 0 0 16px;
+}
+
+.bio-links {
+  color: var(--ink);
+  font-size: 15px;
+  margin: 22px 0 0 !important;
+}
+
+.bio-links .sep {
+  color: var(--ink);
+  margin: 0 6px;
+  user-select: none;
+}
+
+/* Continuous Top-to-Bottom Sections */
+.flow-section {
+  margin-top: 42px;
+}
+
+.flow-section h2 {
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  margin: 0 0 18px;
+}
+
+.paper-list {
+  display: grid;
+  gap: 22px;
+}
+
+.paper-entry {
   margin: 0;
 }
 
-.sidebar-eyebrow {
-  color: var(--blue);
-  font-size: 12.5px;
-  font-weight: 560;
-  line-height: 1.5;
-  margin: 10px 0 0;
+.paper-entry.is-highlighted {
+  background: var(--highlight);
+  margin: -8px -12px;
+  padding: 8px 12px;
 }
 
-.sidebar-affiliation {
-  border-top: 1px solid var(--line);
-  color: var(--body);
-  display: grid;
-  font-size: 13.5px;
-  gap: 4px;
-  line-height: 1.55;
-  margin-top: 18px;
-  padding-top: 16px;
-}
-
-.sidebar-affiliation strong {
-  color: var(--ink);
-  font-size: 14px;
-  font-weight: 640;
-}
-
-.sidebar-affiliation .sidebar-lab {
-  color: var(--muted);
-  font-size: 13px;
-  margin-top: 2px;
-}
-
-.sidebar-links {
-  border-top: 1px solid var(--line);
-  display: grid;
-  gap: 8px;
-  list-style: none;
-  margin: 18px 0 0;
-  padding: 16px 0 0;
-}
-
-.sidebar-links li {
-  font-size: 13.5px;
+.paper-title {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 700;
   line-height: 1.45;
 }
 
-.sidebar-links a {
-  align-items: baseline;
-  color: var(--body);
-  display: flex;
-  gap: 8px;
-  justify-content: space-between;
-  transition: color 0.15s ease;
-}
-
-.sidebar-links .link-label {
-  color: var(--muted);
-  font-size: 12.5px;
-  font-weight: 550;
-}
-
-.sidebar-links .link-val {
-  color: var(--blue);
-  font-size: 13px;
-  font-variant-numeric: tabular-nums;
-}
-
-.sidebar-links a:hover .link-val {
-  color: var(--blue-hover);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.sidebar-toc {
-  border-top: 1px solid var(--line);
-  display: grid;
-  gap: 2px;
-  margin-top: 18px;
-  padding-top: 14px;
-}
-
-.sidebar-toc a {
-  border-left: 2px solid transparent;
-  color: var(--muted);
-  font-size: 13px;
-  font-weight: 500;
-  line-height: 1.4;
-  padding: 5px 0 5px 11px;
-  transition: border-color 0.15s ease, color 0.15s ease;
-}
-
-.sidebar-toc a:hover {
-  color: var(--blue);
-}
-
-.sidebar-toc a.is-active {
-  border-left-color: var(--blue);
-  color: var(--blue);
-  font-weight: 620;
-}
-
-/* ==========================================================================
-   Right Column — Pure Open Typography & Airy Whitespace
-   ========================================================================== */
-.profile-main {
-  min-width: 0;
-}
-
-.lead-block {
-  padding-bottom: 36px;
-}
-
-.lead {
+.paper-authors {
   color: var(--ink);
-  font-size: 17.5px;
-  font-weight: 450;
-  line-height: 1.75;
-  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  margin-top: 2px;
 }
 
-.about-prose {
-  color: var(--body);
-  font-size: 15.5px;
-  line-height: 1.8;
-  margin: 18px 0 0;
+.paper-authors strong {
+  font-weight: 700;
 }
 
-.content-section {
-  border-top: 1px solid var(--line);
-  padding: 38px 0;
-  scroll-margin-top: 76px;
-}
-
-.content-section:last-child {
-  padding-bottom: 0;
-}
-
-.content-section > h2 {
+.paper-venue {
   color: var(--ink);
-  font-size: 19px;
-  font-weight: 680;
-  letter-spacing: -0.02em;
-  line-height: 1.3;
-  margin: 0 0 22px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  margin-top: 1px;
 }
 
-/* Research Interests — Clean Open 2x2 Typographic Grid (No Boxes, No Icons) */
-.interests-open-grid {
-  display: grid;
-  gap: 24px 36px;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.interests-open-grid article h3 {
+.paper-desc {
   color: var(--ink);
-  font-size: 15.5px;
-  font-weight: 640;
-  margin: 0 0 5px;
-}
-
-.interests-open-grid article p {
-  color: var(--body);
   font-size: 14.5px;
   line-height: 1.65;
-  margin: 0;
-}
-
-/* Publications & Software — Open Scholarly Bibliography */
-.entry-list {
-  display: grid;
-  gap: 24px;
-}
-
-.entry-row {
-  display: grid;
-  gap: 20px;
-  grid-template-columns: 104px minmax(0, 1fr);
-}
-
-.entry-side {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  padding-top: 2px;
-}
-
-.entry-side time {
-  color: var(--blue);
-  font-size: 14px;
-  font-variant-numeric: tabular-nums;
-  font-weight: 640;
-}
-
-.entry-side span {
-  color: var(--muted);
-  font-size: 12.5px;
-  line-height: 1.4;
-}
-
-.entry-citation {
-  color: var(--body);
-  font-size: 15px;
-  line-height: 1.72;
-  margin: 0;
-}
-
-.entry-citation strong {
-  color: var(--ink);
-  font-weight: 660;
-}
-
-.entry-citation em {
-  color: var(--ink);
-  font-style: italic;
-}
-
-.entry-citation sup,
-.contribution-note sup {
-  color: var(--blue);
-  font-size: 10px;
-}
-
-.entry-links {
-  align-items: baseline;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 16px;
-  margin-top: 5px;
-}
-
-.doi-link {
-  color: var(--blue);
-  font-size: 13.5px;
-  font-weight: 550;
-}
-
-.doi-link:hover {
-  color: var(--blue-hover);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.contribution-note {
-  color: var(--muted);
-  font-size: 12.5px;
-  margin: 0;
-}
-
-/* Software Entries — Crisp Open List */
-.project-title-line {
-  align-items: baseline;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 10px;
-  margin: 0 0 4px;
-}
-
-.project-title-line h3 {
-  color: var(--ink);
-  font-size: 16px;
-  font-weight: 680;
-  margin: 0;
-}
-
-.project-subtitle {
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 500;
-}
-
-.project-desc {
-  color: var(--body);
-  font-size: 14.5px;
-  line-height: 1.68;
   margin: 4px 0 0;
 }
 
-/* Chronological Lists (News, Honors, Education, Academic Service) */
-.dated-list {
-  display: grid;
-  gap: 18px;
-}
-
-.dated-list article {
-  display: grid;
-  gap: 20px;
-  grid-template-columns: 136px minmax(0, 1fr);
-}
-
-.dated-list time {
-  color: var(--blue);
-  font-size: 13.5px;
-  font-variant-numeric: tabular-nums;
-  font-weight: 600;
-  line-height: 1.6;
-}
-
-.dated-list h3 {
+.footnote-line {
   color: var(--ink);
-  font-size: 15px;
-  font-weight: 640;
-  line-height: 1.48;
-  margin: 0;
-}
-
-.dated-list p {
-  color: var(--body);
-  font-size: 14.5px;
-  line-height: 1.65;
-  margin: 3px 0 0;
-}
-
-.dated-list .supervisor {
-  color: var(--muted);
   font-size: 13.5px;
+  margin: 16px 0 0;
 }
 
-.honor-subnote {
-  color: var(--muted);
-  font-size: 13.5px;
-  line-height: 1.6;
-  margin-top: 4px;
-}
-
-.honor-subnote strong {
-  color: var(--ink);
-  font-weight: 600;
-}
-
-/* ==========================================================================
-   Subpages (Journal Club, AI4Life Radar, Blog, Tutorial, Gallery)
-   ========================================================================== */
+/* Subpages (Journal Club, AI4Life Radar, Blog, Tutorial, Gallery) */
 .collection-shell {
   margin: 0 auto;
-  max-width: 920px;
-  min-height: calc(100vh - 170px);
-  padding: 48px 28px 84px;
+  max-width: 760px;
+  min-height: calc(100vh - 180px);
+  padding: 38px 24px 72px;
 }
 
 .page-header-clean {
-  border-bottom: 1px solid var(--line);
-  margin-bottom: 32px;
-  padding-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .back-link {
-  color: var(--blue);
-  display: inline-flex;
-  font-size: 13.5px;
-  font-weight: 550;
-  margin-bottom: 16px;
-}
-
-.back-link:hover {
-  color: var(--blue-hover);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  display: inline-block;
+  font-size: 14px;
+  margin-bottom: 14px;
 }
 
 .eyebrow {
-  color: var(--blue);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0 0 6px;
 }
 
 .collection-shell h1 {
   color: var(--ink);
-  font-size: clamp(28px, 3.8vw, 36px);
+  font-size: 30px;
   font-weight: 700;
-  letter-spacing: -0.025em;
-  line-height: 1.2;
+  letter-spacing: -0.015em;
+  line-height: 1.22;
   margin: 0;
 }
 
 .collection-description {
-  color: var(--body);
+  color: var(--ink);
   font-size: 15.5px;
   line-height: 1.72;
   margin: 12px 0 0;
-  max-width: 720px;
 }
 
 .collection-list {
-  margin-top: 8px;
+  margin-top: 18px;
 }
 
 .collection-empty,
 .notice {
-  border-left: 2px solid var(--blue);
-  margin-top: 12px;
-  padding: 4px 0 4px 18px;
+  margin-top: 16px;
 }
 
 .collection-empty p,
 .notice p {
-  color: var(--body);
-  font-size: 14.5px;
-  line-height: 1.65;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.68;
   margin: 0;
 }
 
 .collection-empty .notice-label,
 .notice .notice-label {
-  color: var(--ink);
-  font-size: 15px;
-  font-weight: 640;
-  margin-bottom: 3px;
+  font-weight: 700;
+  margin-bottom: 4px;
 }
 
 .archive-item {
-  border-bottom: 1px solid var(--line-soft);
-  display: grid;
-  gap: 20px;
-  grid-template-columns: 116px minmax(0, 1fr);
-  padding: 20px 0;
+  margin-bottom: 22px;
 }
 
 .archive-item time {
-  color: var(--blue);
+  color: var(--ink);
+  display: block;
   font-size: 13.5px;
   font-variant-numeric: tabular-nums;
-  font-weight: 600;
 }
 
 .archive-item h2 {
-  font-size: 17.5px;
-  font-weight: 650;
-  margin: 0 0 6px;
-}
-
-.archive-item h2 a:hover {
-  color: var(--blue);
+  font-size: 17px;
+  font-weight: 700;
+  margin: 2px 0 4px;
 }
 
 .archive-item p {
-  color: var(--body);
+  color: var(--ink);
   font-size: 14.5px;
   margin: 0;
 }
 
 .archive-tags {
-  color: var(--muted);
+  color: var(--ink);
   display: inline-block;
-  font-size: 12.5px;
-  margin-top: 6px;
+  font-size: 13px;
+  margin-top: 4px;
 }
 
 .gallery-grid {
   display: grid;
-  gap: 22px;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
 }
 
 .gallery-item {
@@ -591,8 +306,6 @@ a {
 }
 
 .gallery-item img {
-  border: 1px solid var(--line);
-  border-radius: 6px;
   display: block;
   height: auto;
   width: 100%;
@@ -601,135 +314,52 @@ a {
 .gallery-item figcaption {
   display: grid;
   gap: 2px;
-  padding: 10px 0 0;
+  padding-top: 8px;
 }
 
-.gallery-item figcaption strong {
-  color: var(--ink);
-  font-size: 14.5px;
-}
-
-.gallery-item figcaption span {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-/* ==========================================================================
-   Minimalist Pure-White Footer
-   ========================================================================== */
+/* Minimal Footer */
 footer {
-  align-items: center;
+  align-items: baseline;
   border-top: 1px solid var(--line);
   display: flex;
   justify-content: space-between;
   margin: 0 auto;
-  max-width: 1100px;
-  padding: 26px 28px 44px;
-}
-
-body:not(.home-page) footer {
-  max-width: 920px;
+  max-width: 760px;
+  padding: 20px 24px 44px;
 }
 
 footer p {
-  color: var(--muted);
-  font-size: 13px;
+  color: var(--ink);
+  font-size: 13.5px;
   margin: 0;
 }
 
 footer a {
-  color: var(--blue);
-  font-size: 13px;
-  font-weight: 550;
+  font-size: 13.5px;
 }
 
-footer a:hover {
-  color: var(--blue-hover);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-/* ==========================================================================
-   Responsive Design
-   ========================================================================== */
-@media (max-width: 880px) {
-  .profile-layout {
-    gap: 36px;
-    grid-template-columns: 1fr;
-    padding: 36px 22px 68px;
+@media (max-width: 640px) {
+  body {
+    font-size: 15px;
   }
 
-  .profile-sidebar {
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 24px;
-    position: static;
-  }
-
-  .sidebar-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px 22px;
-  }
-
-  .sidebar-links a {
-    gap: 6px;
-  }
-
-  .sidebar-toc {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 16px;
-  }
-
-  .sidebar-toc a {
-    border-left: 0;
-    padding: 4px 0;
-  }
-
-  .sidebar-toc a.is-active {
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
-}
-
-@media (max-width: 680px) {
   .site-header {
-    align-items: flex-start;
     flex-direction: column;
     gap: 8px;
-    height: auto;
-    padding: 12px 20px;
+    padding: 24px 18px 0;
   }
 
-  .site-header nav {
-    flex-wrap: wrap;
-    gap: 6px 14px;
-    width: 100%;
+  .narrative-page,
+  .collection-shell {
+    padding: 28px 18px 56px;
   }
 
-  .profile-layout,
-  .collection-shell,
   footer {
-    padding-left: 20px;
-    padding-right: 20px;
+    padding: 18px 18px 36px;
   }
 
-  .interests-open-grid {
-    gap: 20px;
-    grid-template-columns: 1fr;
-  }
-
-  .entry-row,
-  .dated-list article,
-  .archive-item {
-    gap: 4px;
-    grid-template-columns: 1fr;
-  }
-
-  .entry-side {
-    align-items: baseline;
-    flex-direction: row;
-    gap: 10px;
+  .bio-section h1 {
+    font-size: 28px;
   }
 }
 
