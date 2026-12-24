@@ -84,10 +84,10 @@ body:has(.radar-shell) footer {
 }
 
 .radar-entry time {
-  color: var(--muted);
+  color: var(--blue);
   font-size: 13px;
   font-variant-numeric: tabular-nums;
-  font-weight: 550;
+  font-weight: 600;
 }
 
 .radar-entry h3 {
@@ -258,7 +258,7 @@ body:has(.radar-shell) footer {
 }
 
 .radar-record-card:hover {
-  border-color: #cbd5e1;
+  border-color: var(--blue-border);
   box-shadow: var(--shadow-md);
 }
 
@@ -316,7 +316,7 @@ body:has(.radar-shell) footer {
   background: transparent;
   border: 0;
   border-radius: 6px;
-  color: #94a3b8;
+  color: rgba(29, 78, 216, 0.45);
   cursor: pointer;
   display: inline-flex;
   font: inherit;

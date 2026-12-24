@@ -24,7 +24,7 @@ ARTICLES_DIR = ROOT / "journal-club" / "articles"
 INDEX_FILE = ROOT / "journal-club" / "index.html"
 START_MARKER = "<!-- JOURNAL_POSTS_START -->"
 END_MARKER = "<!-- JOURNAL_POSTS_END -->"
-VERSION = "20261224-clean"
+VERSION = "20261224-nogray"
 SITE_HOST = "bio-jasperoa.github.io"
 CATEGORY_NAMES = {
     "development-virtual-embryos": "Development & Virtual Embryos",
@@ -439,7 +439,7 @@ def build_article(meta: dict, body: str, slug: str, *, root: Path = ROOT,
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{description}">
-  <meta name="theme-color" content="#fcfcfd">
+  <meta name="theme-color" content="#ffffff">
   <title>{title} | Journal Club</title>
   <link rel="stylesheet" href="/styles.css?v={VERSION}">
   <link rel="stylesheet" href="/nav-emphasis.css?v={VERSION}">

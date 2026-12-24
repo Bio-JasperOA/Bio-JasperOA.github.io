@@ -1,4 +1,4 @@
-/* Unified minimalist navigation styling (kept as separate stylesheet for subpage compatibility) */
+/* Unified zero-gray minimalist navigation styling */
 .site-header nav a.nav-blog,
 .site-header nav a.nav-tutorial,
 .site-header nav a.nav-gallery {
@@ -9,8 +9,8 @@
 .site-header nav a.nav-blog:hover,
 .site-header nav a.nav-tutorial:hover,
 .site-header nav a.nav-gallery:hover {
-  background: var(--line-soft);
-  color: var(--ink);
+  background: var(--blue-soft);
+  color: var(--blue);
 }
 
 .site-header nav a.nav-blog[aria-current="page"],

@@ -65,8 +65,8 @@
 }
 
 .journal-search input::placeholder {
-  color: var(--muted);
-  opacity: 0.75;
+  color: rgba(29, 78, 216, 0.52);
+  opacity: 1;
 }
 
 .journal-search input:focus,
@@ -167,7 +167,7 @@
   background: transparent;
   border: 0;
   border-radius: 6px;
-  color: #94a3b8;
+  color: rgba(29, 78, 216, 0.45);
   cursor: pointer;
   display: inline-flex;
   font: inherit;
@@ -285,10 +285,10 @@
 }
 
 .journal-page-controls button:disabled {
+  border-color: var(--line-soft);
   box-shadow: none;
-  color: var(--muted);
+  color: rgba(29, 78, 216, 0.4);
   cursor: default;
-  opacity: 0.45;
 }
 
 #journal-page-number {

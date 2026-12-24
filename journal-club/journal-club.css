@@ -89,7 +89,7 @@
 }
 
 .jc-card:hover {
-  border-color: #cbd5e1;
+  border-color: var(--blue-border);
   box-shadow: var(--shadow-md);
 }
 
@@ -105,7 +105,7 @@
 }
 
 .jc-card-meta time {
-  color: var(--muted);
+  color: var(--blue);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
 }
@@ -173,7 +173,7 @@
 }
 
 .jc-card-topic:not(:last-child)::after {
-  color: #cbd5e1;
+  color: rgba(29, 78, 216, 0.35);
   content: "\00b7";
   padding-left: 10px;
 }
@@ -445,9 +445,9 @@
 }
 
 .jc-article-body pre {
-  background: #0f172a;
+  background: #091326;
   border-radius: 8px;
-  color: #f8fafc;
+  color: #ffffff;
   max-width: 100%;
   overflow-wrap: normal;
   overflow-x: auto;
