@@ -1,7 +1,5 @@
 .featured-article-note {
-  color: var(--blue);
-  font-size: 12.5px;
-  font-style: normal;
+  color: var(--ink);
+  font-size: var(--fs-body);
   font-weight: 600;
-  letter-spacing: 0.03em;
 }

@@ -1,7 +1,7 @@
 .radar-journal-section {
-  border-top: 1.5px solid var(--rule-strong);
-  margin-top: 48px;
-  padding-top: 24px;
+  border-top: 1.5px solid var(--ink);
+  margin-top: 46px;
+  padding-top: 22px;
 }
 
 .journal-heading-row {
@@ -13,8 +13,8 @@
 }
 
 .journal-star-hint {
-  color: var(--muted);
-  font-size: 13px;
+  color: var(--ink);
+  font-size: var(--fs-small);
   margin: 4px 0 0;
 }
 
@@ -34,8 +34,8 @@
 
 .journal-search span,
 .journal-page-size span {
-  color: var(--muted);
-  font-size: 12px;
+  color: var(--ink);
+  font-size: var(--fs-small);
   font-weight: 600;
 }
 
@@ -45,13 +45,13 @@
   border: 1px solid var(--line);
   color: var(--ink);
   font: inherit;
-  font-size: 13.5px;
-  min-height: 35px;
-  padding: 6px 10px;
+  font-size: var(--fs-small);
+  min-height: 34px;
+  padding: 5px 10px;
 }
 
 .journal-search input {
-  min-width: 250px;
+  min-width: 240px;
 }
 
 .journal-search input:focus,
@@ -61,7 +61,7 @@
 }
 
 .journal-table-wrap {
-  margin-top: 18px;
+  margin-top: 16px;
   overflow-x: auto;
 }
 
@@ -74,24 +74,17 @@
 .journal-index-table th,
 .journal-index-table td {
   border-bottom: 1px solid var(--line-soft);
-  padding: 11px 8px;
+  color: var(--ink);
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  padding: 10px 8px;
   text-align: left;
   vertical-align: top;
 }
 
 .journal-index-table thead th {
   border-bottom: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 11.5px;
   font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-.journal-index-table td {
-  color: var(--body);
-  font-size: 13.5px;
-  line-height: 1.52;
 }
 
 .journal-index-table tbody tr.is-pinned td {
@@ -101,7 +94,7 @@
 .journal-index-table th:first-child,
 .journal-index-table td:first-child {
   padding-left: 0;
-  width: 98px;
+  width: 96px;
 }
 
 .journal-index-table th:last-child,
@@ -134,7 +127,7 @@
   color: var(--blue);
   cursor: pointer;
   font: inherit;
-  font-size: 16px;
+  font-size: var(--fs-body);
   padding: 0 2px;
 }
 
@@ -154,13 +147,13 @@
 }
 
 .journal-score {
-  color: var(--blue);
+  color: var(--ink);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
 }
 
 .journal-jif-value {
-  color: var(--muted);
+  color: var(--ink);
   font-variant-numeric: tabular-nums;
 }
 
@@ -175,8 +168,8 @@
 
 .journal-pagination p,
 #journal-page-number {
-  color: var(--muted);
-  font-size: 13px;
+  color: var(--ink);
+  font-size: var(--fs-small);
   margin: 0;
 }
 
@@ -192,12 +185,13 @@
   color: var(--blue);
   cursor: pointer;
   font: inherit;
-  font-size: 13.5px;
-  font-weight: 550;
+  font-size: var(--fs-small);
+  font-weight: 500;
   padding: 0;
 }
 
 .journal-page-controls button:disabled {
-  opacity: 0.35;
+  color: var(--ink);
   cursor: default;
+  opacity: 0.35;
 }
