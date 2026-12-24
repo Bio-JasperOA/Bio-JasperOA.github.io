@@ -1,22 +1,18 @@
-/* Navigation styles integrated into dark Oxford-navy top bar */
+/* Clean uniform navigation links — no artificial emphasis overrides needed */
 .site-header nav a.nav-blog,
 .site-header nav a.nav-tutorial,
-.site-header nav a.nav-gallery {
-  color: #dbeafe;
-  font-weight: 500;
+.site-header nav a.nav-gallery,
+.site-header nav a.nav-journal-club {
+  color: var(--muted);
 }
 
 .site-header nav a.nav-blog:hover,
 .site-header nav a.nav-tutorial:hover,
-.site-header nav a.nav-gallery:hover {
-  background: rgba(255, 255, 255, 0.13);
-  color: #ffffff;
-}
-
+.site-header nav a.nav-gallery:hover,
+.site-header nav a.nav-journal-club:hover,
 .site-header nav a.nav-blog[aria-current="page"],
 .site-header nav a.nav-tutorial[aria-current="page"],
-.site-header nav a.nav-gallery[aria-current="page"] {
-  background: #ffffff;
-  color: var(--navy-deep);
-  font-weight: 650;
+.site-header nav a.nav-gallery[aria-current="page"],
+.site-header nav a.nav-journal-club[aria-current="page"] {
+  color: var(--blue);
 }

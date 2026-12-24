@@ -1,7 +1,4 @@
-.publication-meta .featured-article-label {
-  background: var(--gold-bg);
-  border: 1px solid var(--gold-border);
-  color: var(--gold-ink);
-  font-style: normal;
-  font-weight: 700;
+.entry-side .featured-article-label {
+  color: var(--blue);
+  font-weight: 620;
 }

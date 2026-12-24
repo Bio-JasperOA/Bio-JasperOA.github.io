@@ -4,56 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="AI for Life Science Radar — top-journal articles and bioRxiv/arXiv preprints selected by Song Jie">
-  <meta name="theme-color" content="#08183a">
+  <meta name="theme-color" content="#ffffff">
   <title>AI for Life Science Radar | Song Jie</title>
-  <link rel="stylesheet" href="../styles.css?v=20261224-portal">
-  <link rel="stylesheet" href="../nav-emphasis.css?v=20261224-portal">
-  <link rel="stylesheet" href="radar.css?v=20261224-portal">
-  <link rel="stylesheet" href="journal-index.css?v=20261224-portal">
+  <link rel="stylesheet" href="../styles.css?v=20261224-fresh">
+  <link rel="stylesheet" href="../nav-emphasis.css?v=20261224-fresh">
+  <link rel="stylesheet" href="radar.css?v=20261224-fresh">
+  <link rel="stylesheet" href="journal-index.css?v=20261224-fresh">
 </head>
 <body>
   <main>
     <header class="site-header">
       <a class="wordmark" href="/">Song Jie</a>
       <nav aria-label="Primary navigation">
-        <a href="/#about">About</a>
-        <a href="/#services">Interests</a>
-        <a href="/#publications">Publications</a>
-        <a href="/#projects">Projects</a>
-        <a href="/#news">News</a>
-        <a href="/#honors">Honors</a>
-        <a href="/#education">Education</a>
-        <span class="nav-divider" aria-hidden="true"></span>
+        <a href="/">Home</a>
+        <a class="nav-journal-club" href="/journal-club/">Journal Club</a>
+        <a href="/statgen-radar/" aria-current="page">AI4Life Radar</a>
         <a class="nav-blog" href="/blog/">Blog</a>
         <a class="nav-tutorial" href="/tutorial/">Tutorial</a>
         <a class="nav-gallery" href="/gallery/">Gallery</a>
-        <a class="nav-journal-club" href="/journal-club/">Journal Club</a>
-        <a href="/statgen-radar/" aria-current="page">AI4Life Radar</a>
       </nav>
     </header>
 
-    <section class="subpage-banner">
-      <div class="subpage-banner-inner">
+    <div class="collection-shell radar-shell">
+      <div class="page-header-clean">
         <a class="back-link" href="/">← Home</a>
-        <p class="eyebrow">Literature Intelligence</p>
         <h1>AI for Life Science Radar</h1>
         <p class="collection-description">Daily monitoring of top-journal articles and bioRxiv/arXiv preprints in AI for life science, with emphasis on foundation models, virtual embryos, developmental biology, and single-cell and spatial omics.</p>
       </div>
-    </section>
 
-    <div class="collection-shell radar-shell">
       <section id="latest" class="radar-latest" aria-live="polite"><p class="notice-label">Loading latest brief…</p></section>
 
       <section class="radar-archive-section">
-        <div class="radar-section-heading"><p class="eyebrow">Archive</p><h2>Daily Briefs</h2></div>
+        <div class="radar-section-heading"><h2>Daily Briefs</h2></div>
         <div id="archive" class="radar-archive" aria-live="polite"></div>
       </section>
 
       <section class="radar-journal-section" aria-labelledby="journal-index-title">
         <div class="radar-section-heading journal-heading-row">
           <div>
-            <p class="eyebrow">Cumulative Index</p>
-            <h2 id="journal-index-title">Index</h2>
+            <h2 id="journal-index-title">Cumulative Literature Index</h2>
             <p class="journal-star-hint">Search any indexed field. Select ☆ to pin useful papers; pinned papers remain ranked by score.</p>
           </div>
           <div class="journal-controls">
@@ -74,11 +63,9 @@
       </section>
     </div>
 
-    <div class="site-footer-wrap">
-      <footer><p>© 2026 Song Jie</p><a href="/">Return home →</a></footer>
-    </div>
+    <footer><p>© 2026 Song Jie</p><a href="/">Return home →</a></footer>
   </main>
-  <script src="radar.js?v=20261224-portal" defer></script>
-  <script src="journal-index.js?v=20261224-portal" defer></script>
+  <script src="radar.js?v=20261224-fresh" defer></script>
+  <script src="journal-index.js?v=20261224-fresh" defer></script>
 </body>
 </html>
