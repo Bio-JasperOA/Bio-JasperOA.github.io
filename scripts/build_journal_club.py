@@ -24,7 +24,7 @@ ARTICLES_DIR = ROOT / "journal-club" / "articles"
 INDEX_FILE = ROOT / "journal-club" / "index.html"
 START_MARKER = "<!-- JOURNAL_POSTS_START -->"
 END_MARKER = "<!-- JOURNAL_POSTS_END -->"
-VERSION = "20260907-compact-cards"
+VERSION = "20261224-clean"
 SITE_HOST = "bio-jasperoa.github.io"
 CATEGORY_NAMES = {
     "development-virtual-embryos": "Development & Virtual Embryos",
@@ -362,8 +362,10 @@ def full_navigation() -> str:
         <a href="/#services">Interests</a>
         <a href="/#news">News</a>
         <a href="/#publications">Publications</a>
+        <a href="/#projects">Projects</a>
         <a href="/#honors">Honors</a>
         <a href="/#education">Education</a>
+        <span class="nav-divider" aria-hidden="true"></span>
         <a class="nav-blog" href="/blog/">Blog</a>
         <a class="nav-tutorial" href="/tutorial/">Tutorial</a>
         <a class="nav-gallery" href="/gallery/">Gallery</a>
@@ -437,9 +439,10 @@ def build_article(meta: dict, body: str, slug: str, *, root: Path = ROOT,
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{description}">
+  <meta name="theme-color" content="#fcfcfd">
   <title>{title} | Journal Club</title>
-  <link rel="stylesheet" href="/styles.css?v=20260811-nav-black">
-  <link rel="stylesheet" href="/nav-emphasis.css?v=20260812-nav-underline-restored">
+  <link rel="stylesheet" href="/styles.css?v={VERSION}">
+  <link rel="stylesheet" href="/nav-emphasis.css?v={VERSION}">
   <link rel="stylesheet" href="/journal-club/journal-club.css?v={VERSION}">
   <script src="/journal-club/journal-club.js?v={VERSION}" defer></script>
   <script>

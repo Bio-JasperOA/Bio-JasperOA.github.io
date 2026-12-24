@@ -1,134 +1,22 @@
-.site-header nav {
-  align-items: center;
-  gap: 20px;
-}
-
-.site-header nav > a {
-  align-items: center;
-  display: inline-flex;
-  font-size: 13px;
-  font-weight: 620;
-  line-height: 1;
-  min-height: 36px;
-}
-
-.site-header nav > a:not(.nav-journal-club):not([href="/statgen-radar/"]) {
-  color: #737b88;
-  transition: color .18s ease, transform .18s ease;
-}
-
-.site-header nav > a:not(.nav-journal-club):not([href="/statgen-radar/"]):hover {
-  color: #343a44;
-  transform: translateY(-1px);
-}
-
+/* Unified minimalist navigation styling (kept as separate stylesheet for subpage compatibility) */
 .site-header nav a.nav-blog,
 .site-header nav a.nav-tutorial,
 .site-header nav a.nav-gallery {
-  background: none;
-  border: 0;
-  color: #111 !important;
-  font-weight: 680;
-  letter-spacing: .005em;
-  padding: 0;
-  position: relative;
-}
-
-.site-header nav a.nav-blog::after,
-.site-header nav a.nav-tutorial::after,
-.site-header nav a.nav-gallery::after {
-  background: #3169c6;
-  bottom: 3px;
-  content: "";
-  height: 2px;
-  left: 50%;
-  opacity: .38;
-  position: absolute;
-  transform: translateX(-50%);
-  transition: opacity .18s ease, width .18s ease;
-  width: 14px;
+  color: var(--muted);
+  font-weight: 500;
 }
 
 .site-header nav a.nav-blog:hover,
 .site-header nav a.nav-tutorial:hover,
-.site-header nav a.nav-gallery:hover,
+.site-header nav a.nav-gallery:hover {
+  background: var(--line-soft);
+  color: var(--ink);
+}
+
 .site-header nav a.nav-blog[aria-current="page"],
 .site-header nav a.nav-tutorial[aria-current="page"],
 .site-header nav a.nav-gallery[aria-current="page"] {
-  color: #000 !important;
-}
-
-.site-header nav a.nav-blog:hover::after,
-.site-header nav a.nav-tutorial:hover::after,
-.site-header nav a.nav-gallery:hover::after,
-.site-header nav a.nav-blog[aria-current="page"]::after,
-.site-header nav a.nav-tutorial[aria-current="page"]::after,
-.site-header nav a.nav-gallery[aria-current="page"]::after {
-  opacity: 1;
-  width: 100%;
-}
-
-.site-header nav a.nav-blog {
-  margin-left: 4px;
-}
-
-.site-header nav a.nav-gallery {
-  margin-right: 2px;
-}
-
-.site-header nav a.nav-journal-club {
-  align-items: center;
-  background: linear-gradient(135deg, rgba(173, 111, 45, .12), rgba(173, 111, 45, .04));
-  border: 1px solid rgba(173, 111, 45, .32);
-  border-radius: 999px;
-  color: #9a5c20;
-  display: inline-flex;
-  font-size: 13px;
-  font-weight: 720;
-  gap: 7px;
-  margin-left: 4px;
-  min-height: 36px;
-  padding: 0 11px 0 9px;
-  transition: background .18s ease, border-color .18s ease, transform .18s ease;
-}
-
-.site-header nav a.nav-journal-club::before {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239a5c20' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5z'/%3E%3Cpath d='M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5z'/%3E%3C/svg%3E");
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: contain;
-  content: "";
-  display: block;
-  flex: 0 0 auto;
-  height: 17px;
-  width: 17px;
-}
-
-.site-header nav a.nav-journal-club:hover,
-.site-header nav a.nav-journal-club[aria-current="page"] {
-  background: rgba(173, 111, 45, .17);
-  border-color: rgba(173, 111, 45, .5);
-  color: #814811;
-  transform: translateY(-1px);
-}
-
-.site-header nav a[href="/statgen-radar/"] {
-  font-size: 13px;
-  min-height: 36px;
-  padding-bottom: 0;
-  padding-top: 0;
-}
-
-@media (max-width: 760px) {
-  .site-header nav {
-    gap: 10px 16px;
-  }
-
-  .site-header nav a,
-  .site-header nav a.nav-blog,
-  .site-header nav a.nav-tutorial,
-  .site-header nav a.nav-gallery,
-  .site-header nav a.nav-journal-club {
-    white-space: nowrap;
-  }
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-weight: 600;
 }
