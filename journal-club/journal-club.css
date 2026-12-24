@@ -143,8 +143,9 @@
 
 .jc-article-shell {
   margin: 0 auto;
-  max-width: 780px;
-  padding: 44px 24px 84px;
+  max-width: var(--page-width);
+  padding: 44px 0 84px;
+  width: calc(100% - 48px);
 }
 
 .jc-article-shell > h1 {
@@ -334,6 +335,7 @@
 
 @media (max-width: 680px) {
   .jc-article-shell {
-    padding: 32px 18px 64px;
+    padding: 32px 0 64px;
+    width: calc(100% - 36px);
   }
 }

@@ -25,6 +25,8 @@
   --fs-h2: 22px;
   --fs-body: 15px;
   --fs-small: 13px;
+
+  --page-width: 820px;
 }
 
 *, *::before, *::after {
@@ -33,6 +35,7 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -76,7 +79,7 @@ a:focus-visible {
   gap: 10px 24px;
   justify-content: space-between;
   margin: 0 auto;
-  max-width: 780px;
+  max-width: var(--page-width);
   padding: 26px 0 16px;
   width: calc(100% - 48px);
 }
@@ -136,8 +139,9 @@ a:focus-visible {
    ========================================================================== */
 .narrative-page {
   margin: 0 auto;
-  max-width: 780px;
-  padding: 44px 24px 84px;
+  max-width: var(--page-width);
+  padding: 44px 0 84px;
+  width: calc(100% - 48px);
 }
 
 .identity-header {
@@ -321,9 +325,10 @@ h2 {
    ========================================================================== */
 .collection-shell {
   margin: 0 auto;
-  max-width: 780px;
+  max-width: var(--page-width);
   min-height: calc(100vh - 190px);
-  padding: 44px 24px 84px;
+  padding: 44px 0 84px;
+  width: calc(100% - 48px);
 }
 
 .page-header-clean {
@@ -445,7 +450,7 @@ footer {
   font-size: var(--fs-small);
   justify-content: space-between;
   margin: 0 auto;
-  max-width: 780px;
+  max-width: var(--page-width);
   padding: 20px 0 44px;
   width: calc(100% - 48px);
 }
@@ -488,7 +493,8 @@ footer a {
 
   .narrative-page,
   .collection-shell {
-    padding: 32px 18px 64px;
+    padding: 32px 0 64px;
+    width: calc(100% - 36px);
   }
 
   footer {

@@ -1,12 +1,3 @@
-.radar-shell {
-  max-width: 880px;
-}
-
-body:has(.radar-shell) .site-header,
-body:has(.radar-shell) footer {
-  max-width: 880px;
-}
-
 .radar-latest {
   border-bottom: 1px solid var(--line);
   margin-bottom: 34px;
