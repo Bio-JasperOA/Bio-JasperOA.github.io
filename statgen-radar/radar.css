@@ -32,14 +32,12 @@ body:has(.radar-shell) footer {
   display: flex;
   flex-wrap: wrap;
   font-size: 13px;
-  gap: 4px 14px;
+  gap: 4px 7px;
   margin: 10px 0 12px;
 }
 
 .radar-chip:not(:last-child)::after {
-  content: " ·";
-  opacity: 0.5;
-  padding-left: 10px;
+  content: ";";
 }
 
 .radar-primary-link {
@@ -158,9 +156,9 @@ body:has(.radar-shell) footer {
 
 .radar-summary-stat strong {
   color: var(--ink);
-  font-family: var(--serif);
-  font-size: 20px;
-  font-weight: 500;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
 }
 
 .radar-table-source {

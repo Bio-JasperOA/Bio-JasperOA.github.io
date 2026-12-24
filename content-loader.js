@@ -8,7 +8,7 @@
   })[char]);
 
   const renderTextItem = (item) => {
-    const tags = Array.isArray(item.tags) ? item.tags.map(escapeHTML).join(" · ") : "";
+    const tags = Array.isArray(item.tags) ? item.tags.map(escapeHTML).join(", ") : "";
     const title = item.url
       ? `<a href="${escapeHTML(item.url)}">${escapeHTML(item.title)}</a>`
       : escapeHTML(item.title);

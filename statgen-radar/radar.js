@@ -108,8 +108,8 @@ async function renderIndex() {
     }
     const latest = items[0];
     latestRoot.innerHTML = `
-      <p class="eyebrow">Latest Brief · ${escapeHtml(latest.date)}</p>
-      <h2>${escapeHtml(latest.title || 'AI for Life Science Radar — Daily Brief')}</h2>
+      <p class="eyebrow">Latest Brief, ${escapeHtml(latest.date)}</p>
+      <h2>${escapeHtml((latest.title || 'AI for Life Science Radar, Daily Brief').replace(/\s*[—|·]\s*/g, ', '))}</h2>
       <p>${escapeHtml(latest.summary || '')}</p>
       <div class="radar-meta">${summaryChips(latest)}</div>
       <a class="radar-primary-link" href="${escapeHtml(latest.url)}">Read the full brief →</a>`;
@@ -119,8 +119,8 @@ async function renderIndex() {
       <article class="radar-entry" data-archive-overflow="${index >= archiveLimit}"${index >= archiveLimit ? ' hidden' : ''}>
         <time datetime="${escapeHtml(item.date)}">${escapeHtml(item.date)}</time>
         <div>
-          <h3>${escapeHtml(item.title || 'Daily Brief')}</h3>
-          <p>${escapeHtml(item.records ?? 0)} records · ${escapeHtml(item.journal_articles ?? 0)} journal articles · ${escapeHtml(item.preprints ?? 0)} preprints</p>
+          <h3>${escapeHtml((item.title || 'Daily Brief').replace(/\s*[—|·]\s*/g, ', '))}</h3>
+          <p>${escapeHtml(item.records ?? 0)} records; ${escapeHtml(item.journal_articles ?? 0)} journal articles; ${escapeHtml(item.preprints ?? 0)} preprints</p>
         </div>
         <a href="${escapeHtml(item.url)}">Open →</a>
       </article>`).join('');
@@ -328,7 +328,7 @@ async function renderArticle() {
     tidyBriefMeta(root);
     injectSummaryGrid(root, stats);
     transformInclusionTable(root);
-    document.title = `AI for Life Science Radar — ${date} | Song Jie`;
+    document.title = `AI for Life Science Radar, ${date}, Jie Song`;
   } catch (error) {
     root.innerHTML = `<h1>Brief unavailable</h1><p>${escapeHtml(error.message)}</p>`;
   }

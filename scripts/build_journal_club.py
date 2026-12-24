@@ -24,7 +24,7 @@ ARTICLES_DIR = ROOT / "journal-club" / "articles"
 INDEX_FILE = ROOT / "journal-club" / "index.html"
 START_MARKER = "<!-- JOURNAL_POSTS_START -->"
 END_MARKER = "<!-- JOURNAL_POSTS_END -->"
-VERSION = "20261224-editorial"
+VERSION = "20261224-twofonts"
 SITE_HOST = "bio-jasperoa.github.io"
 CATEGORY_NAMES = {
     "development-virtual-embryos": "Development & Virtual Embryos",
@@ -413,7 +413,7 @@ def build_article(meta: dict, body: str, slug: str, *, root: Path = ROOT,
     metadata = []
     if text(meta.get("authors")):
         metadata.append(f'<span>{esc(meta["authors"])}</span>')
-    publication = " · ".join(text(meta.get(field)) for field in ("journal", "year") if text(meta.get(field)))
+    publication = ", ".join(text(meta.get(field)) for field in ("journal", "year") if text(meta.get(field)))
     if publication:
         metadata.append(f'<span>{esc(publication)}</span>')
     if text(meta.get("status")):
@@ -433,7 +433,7 @@ def build_article(meta: dict, body: str, slug: str, *, root: Path = ROOT,
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{description}">
   <meta name="theme-color" content="#ffffff">
-  <title>{title} | Journal Club</title>
+  <title>{title}, Journal Club</title>
   <link rel="stylesheet" href="/styles.css?v={VERSION}">
   <link rel="stylesheet" href="/nav-emphasis.css?v={VERSION}">
   <link rel="stylesheet" href="/journal-club/journal-club.css?v={VERSION}">
@@ -451,7 +451,7 @@ def build_article(meta: dict, body: str, slug: str, *, root: Path = ROOT,
     </header>
     <article class="jc-article-shell" data-content-mode="{esc(meta['content_mode'])}">
       <a class="back-link" href="/journal-club/">← Journal Club</a>
-      <p class="eyebrow">Journal Club · <time>{published}</time></p>
+      <p class="eyebrow">Journal Club, <time>{published}</time></p>
       <h1>{title}</h1>
       {meta_html}
       <div class="jc-tags">{category_markup(meta)}{topic_html}</div>

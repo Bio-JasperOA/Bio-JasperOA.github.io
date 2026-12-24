@@ -188,14 +188,14 @@ function renderJournalIndex() {
   }
 
   if (total) {
-    const pinText = pinnedCount ? `${pinnedCount} pinned · ` : '';
+    const pinText = pinnedCount ? `${pinnedCount} pinned; ` : '';
     const rangeText = `Showing ${start + 1}–${end} of ${total}`;
     summary.textContent = journalState.query
-      ? `${pinText}${rangeText} matching papers · ${overallTotal} total indexed`
+      ? `${pinText}${rangeText} matching papers; ${overallTotal} total indexed`
       : `${pinText}${rangeText} indexed papers`;
   } else {
     summary.textContent = journalState.query
-      ? `0 matches · ${overallTotal} total indexed`
+      ? `0 matches; ${overallTotal} total indexed`
       : '0 indexed papers';
   }
 

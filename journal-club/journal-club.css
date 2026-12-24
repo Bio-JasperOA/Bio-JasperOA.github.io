@@ -118,13 +118,11 @@
   color: var(--muted);
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 10px;
+  gap: 4px 6px;
 }
 
 .jc-card-topic:not(:last-child)::after {
-  content: "\00b7";
-  opacity: 0.45;
-  padding-left: 10px;
+  content: ",";
 }
 
 .jc-card-read {
@@ -182,10 +180,8 @@
 
 .jc-article-summary {
   color: var(--body);
-  font-family: var(--serif);
-  font-size: 18px;
-  font-style: italic;
-  line-height: 1.68;
+  font-size: 16px;
+  line-height: 1.75;
   margin: 22px 0;
 }
 
@@ -318,8 +314,7 @@
 
 .jc-article-body blockquote {
   border-left: 2px solid var(--ink);
-  font-family: var(--serif);
-  font-size: 17.5px;
+  font-size: 15.5px;
   font-style: italic;
   margin: 24px 0;
   padding: 2px 0 2px 18px;
