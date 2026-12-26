@@ -1,5 +1,24 @@
 [
   {
+    "inclusion_date": "2026-12-26",
+    "article": "SpliceVI: joint modeling of alternative splicing and gene expression at single-cell resolution",
+    "journal": "bioRxiv",
+    "source": "bioRxiv",
+    "record_type": "Preprint",
+    "doi": "10.1101/2025.11.26.690853",
+    "score": 25.0,
+    "relevance_score": 21.0,
+    "ai_score": 11.0,
+    "life_science_score": 10.0,
+    "priority_score": 0.0,
+    "publication_score": 4.0,
+    "impact_factor": null,
+    "impact_factor_label": "Preprint",
+    "published": "2026-12-25",
+    "profile": "ai-for-life-science",
+    "brief_url": "/statgen-radar/article.html?date=2026-12-26"
+  },
+  {
     "inclusion_date": "2026-12-25",
     "article": "Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks",
     "journal": "bioRxiv",
